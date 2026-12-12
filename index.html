@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PaperRank — which topics your question papers actually ask</title>
+<meta name="description" content="Upload past question papers for one subject. PaperRank extracts every question, tags it to a syllabus topic, and ranks the topics by how often and how recently they were asked. Deterministic, explainable, no predictions.">
+<link rel="stylesheet" href="app.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231e3a5f'/%3E%3Crect x='7' y='16' width='4' height='9' fill='%23f4b860'/%3E%3Crect x='14' y='11' width='4' height='14' fill='%23f4b860'/%3E%3Crect x='21' y='7' width='4' height='18' fill='%23f4b860'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="26" height="26"><rect width="32" height="32" rx="7" fill="#1e3a5f"/><rect x="7" y="16" width="4" height="9" fill="#f4b860"/><rect x="14" y="11" width="4" height="14" fill="#f4b860"/><rect x="21" y="7" width="4" height="18" fill="#f4b860"/></svg>
+      </span>
+      <span>PaperRank</span>
+    </a>
+    <nav class="nav">
+      <a href="#ranking">Ranking</a>
+      <a href="#upload">Upload</a>
+      <a href="#how">How it works</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero wrap">
+    <h1>Find out what your paper actually asks.</h1>
+    <p class="lede">
+      Upload the last few years of question papers for one subject — PDFs or phone photos.
+      PaperRank pulls out every question, tags it to a topic from the syllabus, and ranks the
+      topics by how often and how recently they were asked. Every rank shows the questions behind it.
+    </p>
+    <p class="limits-line">
+      It counts what past papers asked. It does not predict the paper.
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#upload">Analyse my papers</a>
+      <a class="btn" href="#ranking">See the demo result</a>
+    </div>
+    <p class="hero-note" id="demo-note">Loading the demo dataset…</p>
+  </section>
+
+  <section id="ranking" class="wrap section">
+    <div class="section-head">
+      <div>
+        <h2>Topic ranking</h2>
+        <p class="sub" id="ranking-sub"></p>
+      </div>
+      <div class="dataset-switch" id="dataset-switch" hidden>
+        <button class="chip" data-mode="demo">Demo papers</button>
+        <button class="chip" data-mode="upload">My papers</button>
+      </div>
+    </div>
+
+    <div class="formula-card">
+      <div class="formula-main">
+        <span class="mono" id="formula-text"></span>
+      </div>
+      <div class="weights">
+        <label class="weight">
+          <span>Frequency <b id="w-freq-label"></b></span>
+          <input type="range" id="w-freq" min="0" max="100" step="5" value="45">
+          <small>How many questions hit this topic, against the busiest topic.</small>
+        </label>
+        <label class="weight">
+          <span>Marks <b id="w-marks-label"></b></span>
+          <input type="range" id="w-marks" min="0" max="100" step="5" value="35">
+          <small>Total marks this topic carried, against the heaviest topic.</small>
+        </label>
+        <label class="weight">
+          <span>Recency <b id="w-recency-label"></b></span>
+          <input type="range" id="w-recency" min="0" max="100" step="5" value="20">
+          <small>Recent papers count more: each older session is weighted 0.8× the next one.</small>
+        </label>
+      </div>
+      <button class="linkish" id="weights-reset">Reset weights</button>
+    </div>
+
+    <div class="table-wrap">
+      <table class="rank-table">
+        <thead>
+          <tr>
+            <th class="col-rank">#</th>
+            <th>Topic</th>
+            <th class="col-bar">Score</th>
+            <th class="num">Questions</th>
+            <th class="num">Marks</th>
+            <th>Sessions asked</th>
+            <th class="num">Last asked</th>
+          </tr>
+        </thead>
+        <tbody id="rank-body"></tbody>
+      </table>
+    </div>
+    <p class="table-hint">Click a topic to see every question behind its rank.</p>
+    <div id="evidence-panel" class="evidence-panel" hidden></div>
+  </section>
+
+  <section id="repeats" class="wrap section" hidden>
+    <div class="section-head">
+      <div>
+        <h2>Questions that came back</h2>
+        <p class="sub" id="repeats-sub"></p>
+      </div>
+    </div>
+    <div id="repeats-body" class="repeats"></div>
+  </section>
+
+  <section id="plan" class="wrap section" hidden>
+    <div class="section-head">
+      <div>
+        <h2>Study plan for the days you have left</h2>
+        <p class="sub">Hours go out in proportion to the score above. Nothing is invented: the plan is the ranking, spread over your days.</p>
+      </div>
+    </div>
+    <div class="plan-controls">
+      <label>Exam date <input type="date" id="exam-date"></label>
+      <label>Hours per day <input type="number" id="hours-day" min="1" max="12" step="0.5" value="4"></label>
+      <button class="btn btn-primary" id="plan-build">Build plan</button>
+    </div>
+    <div id="plan-body" class="plan"></div>
+  </section>
+
+  <section id="upload" class="wrap section">
+    <div class="section-head">
+      <div>
+        <h2>Analyse your own papers</h2>
+        <p class="sub">PDFs or photos of printed papers. Everything runs in this browser tab — the files are never uploaded to a server.</p>
+      </div>
+    </div>
+
+    <div class="subject-note">
+      <b>v1 reads one syllabus:</b> VTU Data Structures and Applications (18CS32 / 21CS32 / BCS304).
+      Topic tagging uses that subject's topic map, so papers from another subject will tag badly.
+      <span id="topic-count"></span>
+    </div>
+
+    <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Choose question paper files">
+      <div class="dropzone-inner">
+        <svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true"><path fill="currentColor" d="M12 3l5 5h-3v6h-4V8H7l5-5zm-7 14h14v3H5v-3z"/></svg>
+        <p><b>Drop papers here</b> or click to choose</p>
+        <p class="tiny">PDF, JPG, PNG, WEBP · one subject, several years</p>
+      </div>
+      <input type="file" id="file-input" multiple accept=".pdf,image/*" hidden>
+    </div>
+
+    <div id="file-list" class="file-list"></div>
+    <div class="upload-actions">
+      <button class="btn btn-primary" id="run-upload" disabled>Extract questions</button>
+      <span id="upload-status" class="tiny"></span>
+    </div>
+
+    <details class="extracted">
+      <summary>Extracted question text (check it before you trust the ranking)</summary>
+      <div id="extracted-body"></div>
+    </details>
+  </section>
+
+  <section id="how" class="wrap section">
+    <div class="section-head"><div><h2>How it works</h2></div></div>
+    <div class="steps">
+      <div class="step">
+        <span class="step-n">1</span>
+        <h3>Extract</h3>
+        <p>PDF text comes from the page itself. Scanned pages and photos go through OCR in the browser, after the image is resized down so it stays small. Then each numbered question and its a/b/c parts become separate rows.</p>
+      </div>
+      <div class="step">
+        <span class="step-n">2</span>
+        <h3>Tag</h3>
+        <p>Each question is matched against the topic map for the subject: every topic owns a list of weighted phrases. The best match wins, the module printed on the paper nudges it, and every tag shows the phrases it matched so you can overrule it.</p>
+      </div>
+      <div class="step">
+        <span class="step-n">3</span>
+        <h3>Rank</h3>
+        <p>Three numbers per topic — frequency, marks, recency — each scaled against the busiest topic and combined with the weights above. Change a weight and the ranking moves; the arithmetic is the same every time.</p>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <div class="panel">
+        <h3>Repeat detection</h3>
+        <p>Questions are reduced to word pairs (bigrams) after stop words and numbers are stripped, so "50, 30, 10" and "72, 27, 36" compare as the same shape. Two questions from different years are flagged when their bigram sets overlap by at least half. No embeddings, no model — you can read why two questions matched.</p>
+      </div>
+      <div class="panel">
+        <h3>What it does not do</h3>
+        <ul class="plain">
+          <li>It does not predict the next paper. It counts what the old ones asked.</li>
+          <li>It cannot read a question that exists only as a diagram.</li>
+          <li>OCR on a blurry photo misreads words; check the extracted text panel.</li>
+          <li>Tagging is a phrase matcher, not a language model. Confidence below 60% is worth a look.</li>
+          <li>Repeat detection is conservative: a heavily reworded repeat will be missed.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="sources" class="wrap section">
+    <div class="section-head"><div><h2>Where the demo papers come from</h2></div></div>
+    <p class="sub">The preloaded demo is seven real VTU Data Structures and Applications papers from public sources. They are not from any one college's internal exams, and nothing here is presented as your college's papers.</p>
+    <ol id="source-list" class="sources"></ol>
+  </section>
+
+</main>
+
+<footer class="wrap footer">
+  <p>PaperRank v1 · built for Merry Shipmas Bengaluru 2026 · runs entirely in the browser · no account, no upload, no paid service.</p>
+  <p class="tiny" id="footer-stats"></p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@5.1.0/dist/tesseract.min.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
