@@ -1,0 +1,3382 @@
+{
+ "generatedAt": "2026-12-12T07:11:16.070Z",
+ "subject": "Data Structures and Applications",
+ "taxonomyVersion": 1,
+ "weights": {
+  "freq": 0.45,
+  "marks": 0.35,
+  "recency": 0.2
+ },
+ "papers": [
+  {
+   "id": "p2020jan",
+   "label": "Dec 2019 / Jan 2020",
+   "code": "18CS32",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "source": "https://cdn.vtuquestionpapers.in/be-cs-3-sem-data-structures-and-applications-18cs32-jan-2020.pdf"
+  },
+  {
+   "id": "p2020sep",
+   "label": "Aug / Sept 2020",
+   "code": "18CS32",
+   "sessionKey": 2,
+   "sessionLabel": "Aug/Sept 2020",
+   "source": "https://cdn.vtuquestionpapers.in/be-cs-3-sem-data-structures-and-applications-18cs32-sep-2020.pdf"
+  },
+  {
+   "id": "p2021feb",
+   "label": "Jan / Feb 2021",
+   "code": "18CS32",
+   "sessionKey": 3,
+   "sessionLabel": "Jan/Feb 2021",
+   "source": "https://cdn.vtuquestionpapers.in/be-cs-3-sem-data-structures-and-applications-18cs32-feb-2021.pdf"
+  },
+  {
+   "id": "p2021aug",
+   "label": "July / Aug 2021",
+   "code": "18CS32",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "source": "https://cdn.vtuquestionpapers.in/be-cs-3-sem-data-structures-and-applications-18cs32-aug-2021.pdf"
+  },
+  {
+   "id": "p2023jul",
+   "label": "Jun / Jul 2023",
+   "code": "21CS32",
+   "sessionKey": 5,
+   "sessionLabel": "Jun/Jul 2023",
+   "source": "https://www.bldeacet.ac.in/assets/documents/question-papers/CSc%20-ISc-VTU-QP-June-July-2023.pdf"
+  },
+  {
+   "id": "p2023dec",
+   "label": "Dec 2023 / Jan 2024",
+   "code": "21CS32",
+   "sessionKey": 6,
+   "sessionLabel": "Dec 2023/Jan 2024",
+   "source": "https://www.bldeacet.ac.in/assets/documents/question-papers/CSc-and-VTU-QP-DEC-2023-JAN-2024.pdf"
+  },
+  {
+   "id": "p2024dec",
+   "label": "Dec 2024 / Jan 2025",
+   "code": "BCS304",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "source": "https://www.bldeacet.ac.in/assets/documents/question-papers/CSE,%20ISE%20&%20AIML%203rd%20Sem%20VTU%20QP%20Dec.2024-Jan.2025.pdf"
+  }
+ ],
+ "questions": [
+  {
+   "id": "p2020jan-q1",
+   "paperId": "p2020jan",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "code": "18CS32",
+   "module": 1,
+   "qno": 1,
+   "part": "a",
+   "text": "What is data structure? What are the various types of data structure? Explain.",
+   "marks": 5,
+   "topicId": "ds-basics",
+   "confidence": 85,
+   "matched": [
+    "data structure",
+    "types of data structure"
+   ]
+  },
+  {
+   "id": "p2020jan-q2",
+   "paperId": "p2020jan",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "code": "18CS32",
+   "module": 1,
+   "qno": 1,
+   "part": "b",
+   "text": "What is a structure? How is it different from an array? Explain different types of structure declaration with examples and give the differences between union and structure.",
+   "marks": 10,
+   "topicId": "struct-union",
+   "confidence": 67,
+   "matched": [
+    "structure",
+    "union"
+   ]
+  },
+  {
+   "id": "p2020jan-q3",
+   "paperId": "p2020jan",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "code": "18CS32",
+   "module": 1,
+   "qno": 1,
+   "part": "c",
+   "text": "Define pointers. How to declare and initialize pointers, explain with example.",
+   "marks": 5,
+   "topicId": "pointers-dma",
+   "confidence": 100,
+   "matched": [
+    "pointer",
+    "pointers"
+   ]
+  },
+  {
+   "id": "p2020jan-q4",
+   "paperId": "p2020jan",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "code": "18CS32",
+   "module": 1,
+   "qno": 2,
+   "part": "a",
+   "text": "Explain dynamic memory allocation functions in detail.",
+   "marks": 6,
+   "topicId": "pointers-dma",
+   "confidence": 100,
+   "matched": [
+    "dynamic memory",
+    "memory allocation"
+   ]
+  },
+  {
+   "id": "p2020jan-q5",
+   "paperId": "p2020jan",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "code": "18CS32",
+   "module": 1,
+   "qno": 2,
+   "part": "b",
+   "text": "Write the Knuth Morris Pratt pattern matching algorithm and apply the same to search the pattern ‘abcdabcy’ in the text: ‘abcxabcdabxabcdabedabcy’",
+   "marks": 8,
+   "topicId": "strings",
+   "confidence": 100,
+   "matched": [
+    "pattern matching",
+    "knuth",
+    "knuth morris pratt"
+   ]
+  },
+  {
+   "id": "p2020jan-q6",
+   "paperId": "p2020jan",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "code": "18CS32",
+   "module": 1,
+   "qno": 2,
+   "part": "c",
+   "text": "Write a C program to: 28 (1) Comparing strings 5 § (ii) Concatenate two strings",
+   "marks": 6,
+   "topicId": "strings",
+   "confidence": 100,
+   "matched": [
+    "string",
+    "strings"
+   ]
+  },
+  {
+   "id": "p2020jan-q7",
+   "paperId": "p2020jan",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "code": "18CS32",
+   "module": 2,
+   "qno": 3,
+   "part": "a",
+   "text": "Define stack. Give the implementation of push, pop and display functions. Include check for empty and full conditions.",
+   "marks": 7,
+   "topicId": "stack-adts",
+   "confidence": 100,
+   "matched": [
+    "stack",
+    "push",
+    "pop"
+   ]
+  },
+  {
+   "id": "p2020jan-q8",
+   "paperId": "p2020jan",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "code": "18CS32",
+   "module": 2,
+   "qno": 3,
+   "part": "b",
+   "text": "Write the postfix form of the following expressions using stack: GQ) A$B*C-D+E|F\\(G+H) (i) A-B|(C*D$E)",
+   "marks": 6,
+   "topicId": "stack-expressions",
+   "confidence": 59,
+   "matched": [
+    "postfix"
+   ]
+  },
+  {
+   "id": "p2020jan-q9",
+   "paperId": "p2020jan",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "code": "18CS32",
+   "module": 2,
+   "qno": 3,
+   "part": "c",
+   "text": "Write an algorithm to evaluate a postfix expression and apply the same for the given postfix expression ABC-D*+E$F+, assuming A = 6, B = 3, C = 2, D = 5, E = 1 and F = 7.",
+   "marks": 7,
+   "topicId": "stack-expressions",
+   "confidence": 100,
+   "matched": [
+    "postfix",
+    "evaluate a postfix"
+   ]
+  },
+  {
+   "id": "p2020jan-q10",
+   "paperId": "p2020jan",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "code": "18CS32",
+   "module": 2,
+   "qno": 4,
+   "part": "a",
+   "text": "Define recursion. Write a recursive functions for the following: ‘ (i) Factorial of a number 3 (ii) Tower of Hanoi",
+   "marks": 7,
+   "topicId": "recursion",
+   "confidence": 100,
+   "matched": [
+    "recursion",
+    "recursive",
+    "tower of hanoi",
+    "factorial"
+   ]
+  },
+  {
+   "id": "p2020jan-q11",
+   "paperId": "p2020jan",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "code": "18CS32",
+   "module": 2,
+   "qno": 4,
+   "part": "b",
+   "text": "What is the advantage of circular queue over ordinary queue? Write a C program to simulate the working of circular queue of integers using array. Provide the following operations: (1) Insert 2 (ii) Delete (iii) Display",
+   "marks": 8,
+   "topicId": "queue",
+   "confidence": 87,
+   "matched": [
+    "queue",
+    "circular queue",
+    "ordinary queue"
+   ]
+  },
+  {
+   "id": "p2020jan-q12",
+   "paperId": "p2020jan",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "code": "18CS32",
+   "module": 2,
+   "qno": 4,
+   "part": "c",
+   "text": "Write a note on Dequeue and priority queue.",
+   "marks": 5,
+   "topicId": "queue",
+   "confidence": 52,
+   "matched": [
+    "queue",
+    "dequeue"
+   ]
+  },
+  {
+   "id": "p2020jan-q13",
+   "paperId": "p2020jan",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "code": "18CS32",
+   "module": 3,
+   "qno": 5,
+   "part": "a",
+   "text": "What isa linked list? Explain the different types of linked lists with neat diagram.",
+   "marks": 7,
+   "topicId": "sll",
+   "confidence": 100,
+   "matched": [
+    "linked list",
+    "linked lists"
+   ]
+  },
+  {
+   "id": "p2020jan-q14",
+   "paperId": "p2020jan",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "code": "18CS32",
+   "module": 3,
+   "qno": 5,
+   "part": "b",
+   "text": "Write a C function to insert a node at front and delete a node from the rear end in a circular linked list.",
+   "marks": 8,
+   "topicId": "sll",
+   "confidence": 82,
+   "matched": [
+    "linked list",
+    "node",
+    "insert a node",
+    "delete a node"
+   ]
+  },
+  {
+   "id": "p2020jan-q15",
+   "paperId": "p2020jan",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "code": "18CS32",
+   "module": 3,
+   "qno": 5,
+   "part": "c",
+   "text": "Write a C function for the concatenation of two doubly linked lists.",
+   "marks": 5,
+   "topicId": "sll",
+   "confidence": 55,
+   "matched": [
+    "linked list",
+    "linked lists"
+   ]
+  },
+  {
+   "id": "p2020jan-q16",
+   "paperId": "p2020jan",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "code": "18CS32",
+   "module": 3,
+   "qno": 6,
+   "part": "a",
+   "text": "Describe the doubly linked lists with advantages and disadvantages. Write a C function to delete a node from a circular doubly linked list with header node.",
+   "marks": 8,
+   "topicId": "sll",
+   "confidence": 52,
+   "matched": [
+    "linked list",
+    "linked lists",
+    "node",
+    "delete a node"
+   ]
+  },
+  {
+   "id": "p2020jan-q17",
+   "paperId": "p2020jan",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "code": "18CS32",
+   "module": 3,
+   "qno": 6,
+   "part": "b",
+   "text": "For the given sparse matrix, give the diagrammatic linked representation. a=|3",
+   "marks": 4,
+   "topicId": "ll-apps",
+   "confidence": 56,
+   "matched": [
+    "linked representation"
+   ]
+  },
+  {
+   "id": "p2020jan-q18",
+   "paperId": "p2020jan",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "code": "18CS32",
+   "module": 3,
+   "qno": 6,
+   "part": "c",
+   "text": "Write a C function to add two-polynomials represented as circular list with header node.",
+   "marks": 8,
+   "topicId": "dll-cll",
+   "confidence": 57,
+   "matched": [
+    "header node",
+    "circular list"
+   ]
+  },
+  {
+   "id": "p2020jan-q19",
+   "paperId": "p2020jan",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "code": "18CS32",
+   "module": 4,
+   "qno": 7,
+   "part": "a",
+   "text": "What is a tree? With suitable example, define: (1) Binary tree (ii) Level of the binary tree (111) Complete binary tree (iv) Degree of the tree",
+   "marks": 9,
+   "topicId": "tree-basics",
+   "confidence": 100,
+   "matched": [
+    "tree",
+    "binary tree",
+    "complete binary",
+    "degree of the tree",
+    "level of the binary"
+   ]
+  },
+  {
+   "id": "p2020jan-q20",
+   "paperId": "p2020jan",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "code": "18CS32",
+   "module": 4,
+   "qno": 7,
+   "part": "b",
+   "text": "Write the C routines to traverse the tree using: (1) Pre-order traversal (11) Post-order traversal.",
+   "marks": 6,
+   "topicId": "traversals",
+   "confidence": 88,
+   "matched": [
+    "pre order",
+    "post order",
+    "traversal",
+    "traverse"
+   ]
+  },
+  {
+   "id": "p2020jan-q21",
+   "paperId": "p2020jan",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "code": "18CS32",
+   "module": 4,
+   "qno": 7,
+   "part": "c",
+   "text": "For the given data, draw a binary search tree and show the array and linked representation of the same: 100, 85, 45, 55, 110,",
+   "marks": 5,
+   "topicId": "bst",
+   "confidence": 56,
+   "matched": [
+    "binary search tree",
+    "search tree"
+   ]
+  },
+  {
+   "id": "p2020jan-q22",
+   "paperId": "p2020jan",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "code": "18CS32",
+   "module": 4,
+   "qno": 8,
+   "part": "a",
+   "text": "What is the advantage of the threaded binary tree over binary tree? Explain the construction threaded binary tree for 10, 20, 30, 40 and",
+   "marks": 7,
+   "topicId": "threaded",
+   "confidence": 68,
+   "matched": [
+    "threaded binary tree",
+    "threaded binary",
+    "threaded"
+   ]
+  },
+  {
+   "id": "p2020jan-q23",
+   "paperId": "p2020jan",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "code": "18CS32",
+   "module": 4,
+   "qno": 8,
+   "part": "b",
+   "text": "Define expression tree. For a tree given in Fig.Q8(b) traverse the tree using in-order, preorder and post-order traversals. Construct a binary search tree by using the following in-order and preorder traversals: Inorder : BCAEDGHFI Preorder : ABCDEFGHI",
+   "marks": 6,
+   "topicId": "traversals",
+   "confidence": 66,
+   "matched": [
+    "inorder",
+    "in order",
+    "preorder",
+    "post order",
+    "traversal",
+    "traversals",
+    "traverse"
+   ]
+  },
+  {
+   "id": "p2020jan-q24",
+   "paperId": "p2020jan",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "code": "18CS32",
+   "module": 5,
+   "qno": 9,
+   "part": "a",
+   "text": "Define graph. For the given graph, show the adjacency matrix and adjacency list representation of the graph [Ref. Fig.Q9(a)]",
+   "marks": 5,
+   "topicId": "graphs-rep",
+   "confidence": 100,
+   "matched": [
+    "graph",
+    "adjacency",
+    "adjacency matrix",
+    "adjacency list"
+   ]
+  },
+  {
+   "id": "p2020jan-q25-802x",
+   "paperId": "p2020jan",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "code": "18CS32",
+   "module": 5,
+   "qno": 9,
+   "part": "b",
+   "text": "What are the methods used for traversing a graph? Explain any one with example and write a C function for the same.",
+   "marks": 8,
+   "topicId": "graph-traversal",
+   "confidence": 77,
+   "matched": [
+    "traversing a graph"
+   ]
+  },
+  {
+   "id": "p2020jan-q25-jgqc",
+   "paperId": "p2020jan",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "code": "18CS32",
+   "module": 5,
+   "qno": 9,
+   "part": "b",
+   "text": "Write a C function for insertion sort. Sort the following list using insertion sort: 50, 30, 10, 70, 40, 20, 60.",
+   "marks": 7,
+   "topicId": "sorting",
+   "confidence": 100,
+   "matched": [
+    "sort",
+    "insertion sort"
+   ]
+  },
+  {
+   "id": "p2020jan-q26",
+   "paperId": "p2020jan",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "code": "18CS32",
+   "module": 5,
+   "qno": 10,
+   "part": "a",
+   "text": "What is collision? What are the methods to resolve collision? Explain linear probing with an example.",
+   "marks": 7,
+   "topicId": "hashing",
+   "confidence": 100,
+   "matched": [
+    "collision",
+    "linear probing"
+   ]
+  },
+  {
+   "id": "p2020jan-q27",
+   "paperId": "p2020jan",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "code": "18CS32",
+   "module": 5,
+   "qno": 10,
+   "part": "b",
+   "text": "Explain in detail about static and dynamic hashing.",
+   "marks": 6,
+   "topicId": "hashing",
+   "confidence": 100,
+   "matched": [
+    "hash",
+    "hashing",
+    "static and dynamic hashing"
+   ]
+  },
+  {
+   "id": "p2020jan-q28",
+   "paperId": "p2020jan",
+   "sessionKey": 1,
+   "sessionLabel": "Dec 2019/Jan 2020",
+   "code": "18CS32",
+   "module": 5,
+   "qno": 10,
+   "part": "c",
+   "text": "Briefly explain basic operations that can be performed on a file. Explain indexed sequential file organization.",
+   "marks": 7,
+   "topicId": "files",
+   "confidence": 100,
+   "matched": [
+    "file",
+    "file organization",
+    "sequential file",
+    "indexed sequential"
+   ]
+  },
+  {
+   "id": "p2020sep-q1",
+   "paperId": "p2020sep",
+   "sessionKey": 2,
+   "sessionLabel": "Aug/Sept 2020",
+   "code": "18CS32",
+   "module": 1,
+   "qno": 1,
+   "part": "a",
+   "text": "Define data structures. List and explain the different operations that can be carried on arrays.",
+   "marks": 10,
+   "topicId": "arrays",
+   "confidence": 54,
+   "matched": [
+    "array",
+    "arrays",
+    "operations that can be carried on arrays"
+   ]
+  },
+  {
+   "id": "p2020sep-q2",
+   "paperId": "p2020sep",
+   "sessionKey": 2,
+   "sessionLabel": "Aug/Sept 2020",
+   "code": "18CS32",
+   "module": 1,
+   "qno": 1,
+   "part": "b",
+   "text": "Define pointers. List the advantages of pointers over arrays.",
+   "marks": 4,
+   "topicId": "arrays",
+   "confidence": 50,
+   "matched": [
+    "array",
+    "arrays"
+   ]
+  },
+  {
+   "id": "p2020sep-q3",
+   "paperId": "p2020sep",
+   "sessionKey": 2,
+   "sessionLabel": "Aug/Sept 2020",
+   "code": "18CS32",
+   "module": 1,
+   "qno": 1,
+   "part": "c",
+   "text": "Define dynamic memory allocation. List and write with explanation the syntax of dynamic memory allocating functions.",
+   "marks": 6,
+   "topicId": "pointers-dma",
+   "confidence": 100,
+   "matched": [
+    "dynamic memory",
+    "memory allocation",
+    "memory allocating"
+   ]
+  },
+  {
+   "id": "p2020sep-q4",
+   "paperId": "p2020sep",
+   "sessionKey": 2,
+   "sessionLabel": "Aug/Sept 2020",
+   "code": "18CS32",
+   "module": 1,
+   "qno": 2,
+   "part": "a",
+   "text": "Define strings. List and explain any 5 operations with example.",
+   "marks": 12,
+   "topicId": "strings",
+   "confidence": 100,
+   "matched": [
+    "string",
+    "strings"
+   ]
+  },
+  {
+   "id": "p2020sep-q5",
+   "paperId": "p2020sep",
+   "sessionKey": 2,
+   "sessionLabel": "Aug/Sept 2020",
+   "code": "18CS32",
+   "module": 1,
+   "qno": 2,
+   "part": "b",
+   "text": "Is it possible to store the contents of an array into a pointer? Justify your opinion with suitable C statements.",
+   "marks": 8,
+   "topicId": "arrays",
+   "confidence": 50,
+   "matched": [
+    "array"
+   ]
+  },
+  {
+   "id": "p2020sep-q6",
+   "paperId": "p2020sep",
+   "sessionKey": 2,
+   "sessionLabel": "Aug/Sept 2020",
+   "code": "18CS32",
+   "module": 2,
+   "qno": 3,
+   "part": "a",
+   "text": "Define a stack. Explain the different operation that can be performed on stack using C-functions and show them using diagrammatic representations.",
+   "marks": 10,
+   "topicId": "stack-adts",
+   "confidence": 100,
+   "matched": [
+    "stack"
+   ]
+  },
+  {
+   "id": "p2020sep-q7",
+   "paperId": "p2020sep",
+   "sessionKey": 2,
+   "sessionLabel": "Aug/Sept 2020",
+   "code": "18CS32",
+   "module": 2,
+   "qno": 3,
+   "part": "b",
+   "text": "Write an algorithm to convert a parenthesized infix expression to postfix. Apply the algorithm and show the contents of stack during conversion for the expression : 3 ” (A+B *C) * ((D+E-F)/J).",
+   "marks": 7,
+   "topicId": "stack-expressions",
+   "confidence": 87,
+   "matched": [
+    "infix",
+    "postfix",
+    "convert",
+    "parenthesized infix"
+   ]
+  },
+  {
+   "id": "p2020sep-q8",
+   "paperId": "p2020sep",
+   "sessionKey": 2,
+   "sessionLabel": "Aug/Sept 2020",
+   "code": "18CS32",
+   "module": 2,
+   "qno": 3,
+   "part": "c",
+   "text": "Differentiate recursion and iteration process.",
+   "marks": 3,
+   "topicId": "recursion",
+   "confidence": 100,
+   "matched": [
+    "recursion",
+    "recursion and iteration"
+   ]
+  },
+  {
+   "id": "p2020sep-q9",
+   "paperId": "p2020sep",
+   "sessionKey": 2,
+   "sessionLabel": "Aug/Sept 2020",
+   "code": "18CS32",
+   "module": 2,
+   "qno": 4,
+   "part": "a",
+   "text": "Write a C-recursive function for 1) Adding n-odd natural numbers “oe il) Adding n-even natural numbers.",
+   "marks": 8,
+   "topicId": "recursion",
+   "confidence": 100,
+   "matched": [
+    "recursive",
+    "odd natural numbers",
+    "even natural numbers"
+   ]
+  },
+  {
+   "id": "p2020sep-q10",
+   "paperId": "p2020sep",
+   "sessionKey": 2,
+   "sessionLabel": "Aug/Sept 2020",
+   "code": "18CS32",
+   "module": 2,
+   "qno": 4,
+   "part": "b",
+   "text": "Define a queue. List the different types of queues. State the limitation of ordinary queuc. Explain how do you overcome the limitation by specifying the required C-statements and 8 2 diagrammatic representation using an example.",
+   "marks": 12,
+   "topicId": "queue",
+   "confidence": 100,
+   "matched": [
+    "queue",
+    "queues"
+   ]
+  },
+  {
+   "id": "p2020sep-q11",
+   "paperId": "p2020sep",
+   "sessionKey": 2,
+   "sessionLabel": "Aug/Sept 2020",
+   "code": "18CS32",
+   "module": 3,
+   "qno": 5,
+   "part": "a",
+   "text": "With the C—statements, explain how do you create a node, add and delete on Singly Linked 8 > List (SLL) with proper message where each node is containing the details of employee in the O< form of EmpId, EmpName, Empaddr and Empsalary as data fields.",
+   "marks": 10,
+   "topicId": "sll",
+   "confidence": 100,
+   "matched": [
+    "singly linked",
+    "sll",
+    "node"
+   ]
+  },
+  {
+   "id": "p2020sep-q12",
+   "paperId": "p2020sep",
+   "sessionKey": 2,
+   "sessionLabel": "Aug/Sept 2020",
+   "code": "18CS32",
+   "module": 3,
+   "qno": 5,
+   "part": "b",
+   "text": "Write and explain how do you implement the operations of stack using Singly Linked List 3 (SLL) with the help of C—statements.",
+   "marks": 10,
+   "topicId": "sll",
+   "confidence": 73,
+   "matched": [
+    "singly linked",
+    "singly linked list",
+    "sll",
+    "linked list"
+   ]
+  },
+  {
+   "id": "p2020sep-q13",
+   "paperId": "p2020sep",
+   "sessionKey": 2,
+   "sessionLabel": "Aug/Sept 2020",
+   "code": "18CS32",
+   "module": 3,
+   "qno": 6,
+   "part": "a",
+   "text": "Differentiate Single (SLL) and Doubly (DLL) linked lists.",
+   "marks": 4,
+   "topicId": "sll",
+   "confidence": 68,
+   "matched": [
+    "sll",
+    "linked list",
+    "linked lists"
+   ]
+  },
+  {
+   "id": "p2020sep-q14",
+   "paperId": "p2020sep",
+   "sessionKey": 2,
+   "sessionLabel": "Aug/Sept 2020",
+   "code": "18CS32",
+   "module": 3,
+   "qno": 6,
+   "part": "b",
+   "text": "State the advantage of Doubly Linked List over Singly Linked List.",
+   "marks": 2,
+   "topicId": "sll",
+   "confidence": 68,
+   "matched": [
+    "singly linked",
+    "singly linked list",
+    "linked list"
+   ]
+  },
+  {
+   "id": "p2020sep-q15",
+   "paperId": "p2020sep",
+   "sessionKey": 2,
+   "sessionLabel": "Aug/Sept 2020",
+   "code": "18CS32",
+   "module": 3,
+   "qno": 6,
+   "part": "c",
+   "text": "Implement addition and deletion of a NODE on a Doubly Linked List (DLL) with required C—statements.",
+   "marks": 14,
+   "topicId": "dll-cll",
+   "confidence": 61,
+   "matched": [
+    "doubly linked",
+    "doubly",
+    "dll"
+   ]
+  },
+  {
+   "id": "p2020sep-q16",
+   "paperId": "p2020sep",
+   "sessionKey": 2,
+   "sessionLabel": "Aug/Sept 2020",
+   "code": "18CS32",
+   "module": 4,
+   "qno": 7,
+   "part": "a",
+   "text": "Define a binary tree. Explain how do you construct and add a NODE to binary tree using C-—statements. Also explain how do you represent a binary tree using arrays.",
+   "marks": 9,
+   "topicId": "tree-basics",
+   "confidence": 67,
+   "matched": [
+    "tree",
+    "binary tree"
+   ]
+  },
+  {
+   "id": "p2020sep-q17",
+   "paperId": "p2020sep",
+   "sessionKey": 2,
+   "sessionLabel": "Aug/Sept 2020",
+   "code": "18CS32",
+   "module": 4,
+   "qno": 7,
+   "part": "b",
+   "text": "Define binary tree traversal method. List and explain the different binary tree traversal methods along with C—functions.",
+   "marks": 8,
+   "topicId": "tree-basics",
+   "confidence": 64,
+   "matched": [
+    "tree",
+    "binary tree"
+   ]
+  },
+  {
+   "id": "p2020sep-q18",
+   "paperId": "p2020sep",
+   "sessionKey": 2,
+   "sessionLabel": "Aug/Sept 2020",
+   "code": "18CS32",
+   "module": 4,
+   "qno": 7,
+   "part": "c",
+   "text": "Find the INORDER, PREORDER and POSTORDER for the following : fe,",
+   "marks": 3,
+   "topicId": "traversals",
+   "confidence": 100,
+   "matched": [
+    "inorder",
+    "preorder",
+    "postorder"
+   ]
+  },
+  {
+   "id": "p2020sep-q19",
+   "paperId": "p2020sep",
+   "sessionKey": 2,
+   "sessionLabel": "Aug/Sept 2020",
+   "code": "18CS32",
+   "module": 4,
+   "qno": 8,
+   "part": "a",
+   "text": "Define expression tree. Using a C—function, explain how do you construct a expression tree. Construct an expression tree for : a+b * c/f* g—h.",
+   "marks": 10,
+   "topicId": "expr-tree",
+   "confidence": 70,
+   "matched": [
+    "expression tree"
+   ]
+  },
+  {
+   "id": "p2020sep-q20",
+   "paperId": "p2020sep",
+   "sessionKey": 2,
+   "sessionLabel": "Aug/Sept 2020",
+   "code": "18CS32",
+   "module": 4,
+   "qno": 8,
+   "part": "b",
+   "text": "With diagrammatic explanation, explain how do you create and construct a BST. Also write C-—functions for the same.",
+   "marks": 10,
+   "topicId": "bst",
+   "confidence": 100,
+   "matched": [
+    "bst"
+   ]
+  },
+  {
+   "id": "p2020sep-q21",
+   "paperId": "p2020sep",
+   "sessionKey": 2,
+   "sessionLabel": "Aug/Sept 2020",
+   "code": "18CS32",
+   "module": 5,
+   "qno": 9,
+   "part": "a",
+   "text": "Define a graph and its traversal methods. List and explain the different graph traversal methods. Find the resultants of the types of graph traversal methods on the following graph : (consider ‘a’ as starting vertex).",
+   "marks": 12,
+   "topicId": "graph-traversal",
+   "confidence": 80,
+   "matched": [
+    "graph traversal",
+    "traversal methods"
+   ]
+  },
+  {
+   "id": "p2020sep-q22",
+   "paperId": "p2020sep",
+   "sessionKey": 2,
+   "sessionLabel": "Aug/Sept 2020",
+   "code": "18CS32",
+   "module": 5,
+   "qno": 9,
+   "part": "b",
+   "text": "Write address calculation sort algorithm. Sort Z, A, P, Q, I, J, K using the address calculation sort algorithm.",
+   "marks": 8,
+   "topicId": "sorting",
+   "confidence": 71,
+   "matched": [
+    "sort",
+    "address calculation sort"
+   ]
+  },
+  {
+   "id": "p2020sep-q23",
+   "paperId": "p2020sep",
+   "sessionKey": 2,
+   "sessionLabel": "Aug/Sept 2020",
+   "code": "18CS32",
+   "module": 5,
+   "qno": 10,
+   "part": "a",
+   "text": "Define file. List basic file operations. Explain any four operations with syntax and example.",
+   "marks": 10,
+   "topicId": "files",
+   "confidence": 100,
+   "matched": [
+    "file",
+    "file operations"
+   ]
+  },
+  {
+   "id": "p2020sep-q24",
+   "paperId": "p2020sep",
+   "sessionKey": 2,
+   "sessionLabel": "Aug/Sept 2020",
+   "code": "18CS32",
+   "module": 5,
+   "qno": 10,
+   "part": "b",
+   "text": "Define Hashing. Explain the method of sorting data using a Hash function in a Hash table. Identify the problem that occurs during the value storage. Explain how do you resolve the problem using Hashing technique.",
+   "marks": 10,
+   "topicId": "hashing",
+   "confidence": 73,
+   "matched": [
+    "hash",
+    "hashing",
+    "hash function",
+    "hash table"
+   ]
+  },
+  {
+   "id": "p2021feb-q1",
+   "paperId": "p2021feb",
+   "sessionKey": 3,
+   "sessionLabel": "Jan/Feb 2021",
+   "code": "18CS32",
+   "module": 1,
+   "qno": 1,
+   "part": null,
+   "text": "Define data structures. Explain with neat block schematic different types of data structures with examples. What are the primitive operations that can be performed?",
+   "marks": 10,
+   "topicId": "ds-basics",
+   "confidence": 84,
+   "matched": [
+    "data structure",
+    "data structures",
+    "primitive operation",
+    "types of data structure"
+   ]
+  },
+  {
+   "id": "p2021feb-q2",
+   "paperId": "p2021feb",
+   "sessionKey": 3,
+   "sessionLabel": "Jan/Feb 2021",
+   "code": "18CS32",
+   "module": 1,
+   "qno": 3,
+   "part": "b",
+   "text": "Define sparse matrix. Express the following matrix in triplet form and find its transpose.",
+   "marks": 10,
+   "topicId": "sparse-poly",
+   "confidence": 100,
+   "matched": [
+    "sparse matrix",
+    "triplet",
+    "transpose"
+   ]
+  },
+  {
+   "id": "p2021feb-q3",
+   "paperId": "p2021feb",
+   "sessionKey": 3,
+   "sessionLabel": "Jan/Feb 2021",
+   "code": "18CS32",
+   "module": 1,
+   "qno": 3,
+   "part": "a",
+   "text": "Explain any four dynamic memory allocation functions with syntax and example.",
+   "marks": 10,
+   "topicId": "pointers-dma",
+   "confidence": 100,
+   "matched": [
+    "dynamic memory",
+    "memory allocation"
+   ]
+  },
+  {
+   "id": "p2021feb-q4",
+   "paperId": "p2021feb",
+   "sessionKey": 3,
+   "sessionLabel": "Jan/Feb 2021",
+   "code": "18CS32",
+   "module": 1,
+   "qno": 3,
+   "part": "b",
+   "text": "What do you mean by pattern matching? Outline the KMP algorithm. Implement the same to Sore find out the occurrence of following pattern. P:ABCDABD 28 S:ABC ABCDAB ABCDABCDABDE",
+   "marks": 10,
+   "topicId": "strings",
+   "confidence": 100,
+   "matched": [
+    "pattern matching",
+    "kmp"
+   ]
+  },
+  {
+   "id": "p2021feb-q5",
+   "paperId": "p2021feb",
+   "sessionKey": 3,
+   "sessionLabel": "Jan/Feb 2021",
+   "code": "18CS32",
+   "module": 1,
+   "qno": 3,
+   "part": "a",
+   "text": "Define Recursion. Let A and be nonnegative integers. Suppose a function GCD is recursively defined on follows: “8 GCD(A, B) = GCD (B, A) if A< GCD(B, MOD(A, B)) otherwise 53 Here MOD(A, B) read as A Modulo B. Evaluate GCD(20,",
+   "marks": 4,
+   "topicId": "recursion",
+   "confidence": 100,
+   "matched": [
+    "recursion",
+    "gcd",
+    "recursively defined"
+   ]
+  },
+  {
+   "id": "p2021feb-q6",
+   "paperId": "p2021feb",
+   "sessionKey": 3,
+   "sessionLabel": "Jan/Feb 2021",
+   "code": "18CS32",
+   "module": 2,
+   "qno": 3,
+   "part": "b",
+   "text": "Write C function for push( ), pop( ) and display( ) routine of STACK. Pop",
+   "marks": 8,
+   "topicId": "stack-adts",
+   "confidence": 100,
+   "matched": [
+    "stack",
+    "push",
+    "pop"
+   ]
+  },
+  {
+   "id": "p2021feb-q7",
+   "paperId": "p2021feb",
+   "sessionKey": 3,
+   "sessionLabel": "Jan/Feb 2021",
+   "code": "18CS32",
+   "module": 2,
+   "qno": 3,
+   "part": "c",
+   "text": "Outline the algorithm for infix to postfix. Using the same algorithm convert following INFIX expression to equivalent POSTFIX. ((H * ((((A + ((B + C) * D)) * F) * G) * E)) + J) O< mee",
+   "marks": 8,
+   "topicId": "stack-expressions",
+   "confidence": 100,
+   "matched": [
+    "infix",
+    "postfix",
+    "convert"
+   ]
+  },
+  {
+   "id": "p2021feb-q8",
+   "paperId": "p2021feb",
+   "sessionKey": 3,
+   "sessionLabel": "Jan/Feb 2021",
+   "code": "18CS32",
+   "module": 2,
+   "qno": 4,
+   "part": "a",
+   "text": "Write aC function CQInsert( ) and CQDelete( ) operations on circular queue.",
+   "marks": 8,
+   "topicId": "queue",
+   "confidence": 100,
+   "matched": [
+    "queue",
+    "circular queue"
+   ]
+  },
+  {
+   "id": "p2021feb-q9",
+   "paperId": "p2021feb",
+   "sessionKey": 3,
+   "sessionLabel": "Jan/Feb 2021",
+   "code": "18CS32",
+   "module": 2,
+   "qno": 4,
+   "part": "b",
+   "text": "Outline the algorithm for infix to prefix. Using the same algorithm convert following INFIX 5 to equivalent PREFIX. ((H * ((((A + ((B + C) * D)) * F) * G) * E)) + J)",
+   "marks": 8,
+   "topicId": "stack-expressions",
+   "confidence": 100,
+   "matched": [
+    "infix",
+    "prefix",
+    "convert"
+   ]
+  },
+  {
+   "id": "p2021feb-q10",
+   "paperId": "p2021feb",
+   "sessionKey": 3,
+   "sessionLabel": "Jan/Feb 2021",
+   "code": "18CS32",
+   "module": 2,
+   "qno": 4,
+   "part": "c",
+   "text": "Evaluate the following postfix expression by showing the contents of the stack. 546+*493/+*",
+   "marks": 4,
+   "topicId": "stack-expressions",
+   "confidence": 59,
+   "matched": [
+    "postfix"
+   ]
+  },
+  {
+   "id": "p2021feb-q11",
+   "paperId": "p2021feb",
+   "sessionKey": 3,
+   "sessionLabel": "Jan/Feb 2021",
+   "code": "18CS32",
+   "module": 3,
+   "qno": 5,
+   "part": "a",
+   "text": "Write C functions for the following operations on linked list: 1) Insertion at the beginning 11) Insertion at the end iii) Deletion at the beginning iv) Deletion at the end.",
+   "marks": 12,
+   "topicId": "sll",
+   "confidence": 100,
+   "matched": [
+    "linked list",
+    "insertion at the beginning",
+    "deletion at the end"
+   ]
+  },
+  {
+   "id": "p2021feb-q12",
+   "paperId": "p2021feb",
+   "sessionKey": 3,
+   "sessionLabel": "Jan/Feb 2021",
+   "code": "18CS32",
+   "module": 3,
+   "qno": 5,
+   "part": "b",
+   "text": "Explain concept of sparse matrix representation using linked list. Represent the following sparse matrix in linked list format. A=",
+   "marks": 8,
+   "topicId": "sll",
+   "confidence": 56,
+   "matched": [
+    "linked list"
+   ]
+  },
+  {
+   "id": "p2021feb-q13",
+   "paperId": "p2021feb",
+   "sessionKey": 3,
+   "sessionLabel": "Jan/Feb 2021",
+   "code": "18CS32",
+   "module": 3,
+   "qno": 6,
+   "part": "a",
+   "text": "Write C function to add two polynomials. Show the linked list representation of below two polynomials and in addition. POLY 2: 3x7 + 2x",
+   "marks": 8,
+   "topicId": "ll-apps",
+   "confidence": 60,
+   "matched": [
+    "add two polynomials"
+   ]
+  },
+  {
+   "id": "p2021feb-q14",
+   "paperId": "p2021feb",
+   "sessionKey": 3,
+   "sessionLabel": "Jan/Feb 2021",
+   "code": "18CS32",
+   "module": 3,
+   "qno": 6,
+   "part": "b",
+   "text": "Write C functions for following operations on circular linked list: 1) Insertion at the beginning ii) Insertion at the end iti) Deletion at the beginning iv) Deletion at the end.",
+   "marks": 12,
+   "topicId": "sll",
+   "confidence": 80,
+   "matched": [
+    "linked list",
+    "insertion at the beginning",
+    "deletion at the end"
+   ]
+  },
+  {
+   "id": "p2021feb-q15",
+   "paperId": "p2021feb",
+   "sessionKey": 3,
+   "sessionLabel": "Jan/Feb 2021",
+   "code": "18CS32",
+   "module": 4,
+   "qno": 7,
+   "part": "a",
+   "text": "Define Binary tree with an example. Write C recursive routine to traverse the given tree using inorder, preorder and postorder.",
+   "marks": 8,
+   "topicId": "traversals",
+   "confidence": 62,
+   "matched": [
+    "inorder",
+    "preorder",
+    "postorder",
+    "traverse"
+   ]
+  },
+  {
+   "id": "p2021feb-q16",
+   "paperId": "p2021feb",
+   "sessionKey": 3,
+   "sessionLabel": "Jan/Feb 2021",
+   "code": "18CS32",
+   "module": 4,
+   "qno": 7,
+   "part": "b",
+   "text": "Define binary search tree. Draw the BST for the following input: Give recursive search function to search an element in that tree.",
+   "marks": 6,
+   "topicId": "bst",
+   "confidence": 80,
+   "matched": [
+    "binary search tree",
+    "bst",
+    "search tree"
+   ]
+  },
+  {
+   "id": "p2021feb-q17",
+   "paperId": "p2021feb",
+   "sessionKey": 3,
+   "sessionLabel": "Jan/Feb 2021",
+   "code": "18CS32",
+   "module": 4,
+   "qno": 7,
+   "part": "c",
+   "text": "Given the following traversal, draw a binary tree: i) Inorder:42516738 Postorder:4526783 1 1) Preorder: ABCEIFJDGHKL Inorder:EICFJBGDKHLA",
+   "marks": 6,
+   "topicId": "traversals",
+   "confidence": 63,
+   "matched": [
+    "inorder",
+    "preorder",
+    "postorder",
+    "traversal"
+   ]
+  },
+  {
+   "id": "p2021feb-q18",
+   "paperId": "p2021feb",
+   "sessionKey": 3,
+   "sessionLabel": "Jan/Feb 2021",
+   "code": "18CS32",
+   "module": 4,
+   "qno": 8,
+   "part": "a",
+   "text": "Represent the below given tree in Fig.Q.8(a), using Linked list representation i) Left child right sibling representation. KE (GQ) CAD ~e",
+   "marks": 8,
+   "topicId": "tree-basics",
+   "confidence": 76,
+   "matched": [
+    "tree",
+    "sibling",
+    "left child right sibling"
+   ]
+  },
+  {
+   "id": "p2021feb-q19",
+   "paperId": "p2021feb",
+   "sessionKey": 3,
+   "sessionLabel": "Jan/Feb 2021",
+   "code": "18CS32",
+   "module": 4,
+   "qno": 8,
+   "part": "b",
+   "text": "Define threaded binary tree. List its advantages and disadvantages. Draw the one way threading and two way threading of the following binary tree. (Refer Fig-Q.8(b)). G0",
+   "marks": 8,
+   "topicId": "threaded",
+   "confidence": 82,
+   "matched": [
+    "threaded binary tree",
+    "threaded binary",
+    "threaded",
+    "threading",
+    "one way threading",
+    "two way threading"
+   ]
+  },
+  {
+   "id": "p2021feb-q20",
+   "paperId": "p2021feb",
+   "sessionKey": 3,
+   "sessionLabel": "Jan/Feb 2021",
+   "code": "18CS32",
+   "module": 4,
+   "qno": 8,
+   "part": "c",
+   "text": "Write function to insert an element in a binary search tree.",
+   "marks": 4,
+   "topicId": "bst",
+   "confidence": 83,
+   "matched": [
+    "binary search tree",
+    "search tree",
+    "insert an element in a binary search tree"
+   ]
+  },
+  {
+   "id": "p2021feb-q21",
+   "paperId": "p2021feb",
+   "sessionKey": 3,
+   "sessionLabel": "Jan/Feb 2021",
+   "code": "18CS32",
+   "module": 5,
+   "qno": 9,
+   "part": "a",
+   "text": "Define the following terminologies with examples: i)Digraph i) Weighted graph ili) Self loop iv) Parallel edges",
+   "marks": 8,
+   "topicId": "graphs-rep",
+   "confidence": 100,
+   "matched": [
+    "graph",
+    "digraph",
+    "weighted graph",
+    "self loop",
+    "parallel edges"
+   ]
+  },
+  {
+   "id": "p2021feb-q22",
+   "paperId": "p2021feb",
+   "sessionKey": 3,
+   "sessionLabel": "Jan/Feb 2021",
+   "code": "18CS32",
+   "module": 5,
+   "qno": 9,
+   "part": "b",
+   "text": "Give the adjacency matrix, incidence matrix and linked list representation of the following undirected graph. ey ee)",
+   "marks": 6,
+   "topicId": "graphs-rep",
+   "confidence": 79,
+   "matched": [
+    "graph",
+    "adjacency",
+    "adjacency matrix",
+    "incidence matrix"
+   ]
+  },
+  {
+   "id": "p2021feb-q23",
+   "paperId": "p2021feb",
+   "sessionKey": 3,
+   "sessionLabel": "Jan/Feb 2021",
+   "code": "18CS32",
+   "module": 5,
+   "qno": 9,
+   "part": "c",
+   "text": "Arrange the following elements in ascending order using RADIX SORT 151, 60, 875, 342, 12,477, 689, 128,",
+   "marks": 6,
+   "topicId": "sorting",
+   "confidence": 100,
+   "matched": [
+    "sort",
+    "radix",
+    "ascending order"
+   ]
+  },
+  {
+   "id": "p2021feb-q24",
+   "paperId": "p2021feb",
+   "sessionKey": 3,
+   "sessionLabel": "Jan/Feb 2021",
+   "code": "18CS32",
+   "module": 5,
+   "qno": 10,
+   "part": "a",
+   "text": "Explain different types of HASH function with example.",
+   "marks": 19,
+   "topicId": "hashing",
+   "confidence": 100,
+   "matched": [
+    "hash",
+    "hash function"
+   ]
+  },
+  {
+   "id": "p2021feb-q25",
+   "paperId": "p2021feb",
+   "sessionKey": 3,
+   "sessionLabel": "Jan/Feb 2021",
+   "code": "18CS32",
+   "module": 5,
+   "qno": 10,
+   "part": "b",
+   "text": "Explain any five file operations along with syntax and example. *e RRR",
+   "marks": 10,
+   "topicId": "files",
+   "confidence": 100,
+   "matched": [
+    "file",
+    "file operations"
+   ]
+  },
+  {
+   "id": "p2021aug-q1",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": null,
+   "qno": 1,
+   "part": "a",
+   "text": "Write the drawback of static memory allocation. Explain in detail the different functions of dynamic memory allocation.",
+   "marks": 8,
+   "topicId": "ds-basics",
+   "confidence": 60,
+   "matched": [
+    "static memory allocation",
+    "drawback of static"
+   ]
+  },
+  {
+   "id": "p2021aug-q2",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": null,
+   "qno": 1,
+   "part": "b",
+   "text": "Write a program to search for key element in an array using binary search.",
+   "marks": 7,
+   "topicId": "arrays",
+   "confidence": 100,
+   "matched": [
+    "array",
+    "binary search",
+    "search for key element in an array"
+   ]
+  },
+  {
+   "id": "p2021aug-q3",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": null,
+   "qno": 1,
+   "part": "c",
+   "text": "Write the difference between structure and union.",
+   "marks": 5,
+   "topicId": "struct-union",
+   "confidence": 100,
+   "matched": [
+    "structure",
+    "union",
+    "difference between structure and union"
+   ]
+  },
+  {
+   "id": "p2021aug-q4",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": null,
+   "qno": 2,
+   "part": "a",
+   "text": "Write a program to sort integers in increasing order using selection sort algorithm.",
+   "marks": 6,
+   "topicId": "sorting",
+   "confidence": 100,
+   "matched": [
+    "sort",
+    "selection sort"
+   ]
+  },
+  {
+   "id": "p2021aug-q5",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": null,
+   "qno": 2,
+   "part": "b",
+   "text": "Write a function: (i) to find out the length of the string (ii) string concatenation, without using built-in function.",
+   "marks": 8,
+   "topicId": "strings",
+   "confidence": 100,
+   "matched": [
+    "string"
+   ]
+  },
+  {
+   "id": "p2021aug-q6",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": null,
+   "qno": 2,
+   "part": "c",
+   "text": "Write a program to search for an element in the sparse matrix.",
+   "marks": 6,
+   "topicId": "sparse-poly",
+   "confidence": 100,
+   "matched": [
+    "sparse matrix"
+   ]
+  },
+  {
+   "id": "p2021aug-q7",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": null,
+   "qno": 3,
+   "part": "a",
+   "text": "What is stack? Write a program to implement push, pop and display operations for stacks =e using arrays.",
+   "marks": 8,
+   "topicId": "stack-adts",
+   "confidence": 81,
+   "matched": [
+    "stack",
+    "stacks",
+    "push",
+    "pop",
+    "display operations for stacks"
+   ]
+  },
+  {
+   "id": "p2021aug-q8",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": null,
+   "qno": 3,
+   "part": "b",
+   "text": "Convert the following infix expression to post fix expression: (i) (A+(B-C)*D)AE+F) (ii) X¥$SY$SZ—-M+N+P/Q",
+   "marks": 6,
+   "topicId": "stack-expressions",
+   "confidence": 100,
+   "matched": [
+    "infix",
+    "post fix",
+    "convert"
+   ]
+  },
+  {
+   "id": "p2021aug-q9",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": null,
+   "qno": 3,
+   "part": "c",
+   "text": "Write a program to evaluate the postfix expression.",
+   "marks": 6,
+   "topicId": "stack-expressions",
+   "confidence": 100,
+   "matched": [
+    "postfix",
+    "evaluate the postfix"
+   ]
+  },
+  {
+   "id": "p2021aug-q10",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": null,
+   "qno": 4,
+   "part": "a",
+   "text": "Explain the drawback of ordinary queue. Write a program to implement push, pop and $2 display operations for circular queue using array.",
+   "marks": 8,
+   "topicId": "queue",
+   "confidence": 66,
+   "matched": [
+    "queue",
+    "circular queue",
+    "ordinary queue"
+   ]
+  },
+  {
+   "id": "p2021aug-q11",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": null,
+   "qno": 4,
+   "part": "b",
+   "text": "Write a recursive program to find out the GCD of two numbers.",
+   "marks": 5,
+   "topicId": "recursion",
+   "confidence": 100,
+   "matched": [
+    "recursive",
+    "gcd"
+   ]
+  },
+  {
+   "id": "p2021aug-q12",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": null,
+   "qno": 4,
+   "part": "c",
+   "text": "What is double ended queue? Write a program to implement the same with required functions. uv =e",
+   "marks": 7,
+   "topicId": "queue",
+   "confidence": 100,
+   "matched": [
+    "queue",
+    "double ended queue"
+   ]
+  },
+  {
+   "id": "p2021aug-q13",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": null,
+   "qno": 5,
+   "part": "a",
+   "text": "Write a program to implement queue using singly linked list. prog Pp q g§ singly",
+   "marks": 8,
+   "topicId": "sll",
+   "confidence": 70,
+   "matched": [
+    "singly linked",
+    "singly linked list",
+    "linked list"
+   ]
+  },
+  {
+   "id": "p2021aug-q14",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": null,
+   "qno": 5,
+   "part": "b",
+   "text": "Write a function to search for key element in a list using Singly Linked List.",
+   "marks": 6,
+   "topicId": "sll",
+   "confidence": 100,
+   "matched": [
+    "singly linked",
+    "singly linked list",
+    "linked list",
+    "search for key element in a list"
+   ]
+  },
+  {
+   "id": "p2021aug-q15",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": null,
+   "qno": 5,
+   "part": "c",
+   "text": "Write a function to delete a node based on information field using doubly Linked List. 3 2S",
+   "marks": 6,
+   "topicId": "sll",
+   "confidence": 64,
+   "matched": [
+    "linked list",
+    "node",
+    "delete a node"
+   ]
+  },
+  {
+   "id": "p2021aug-q16",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": 3,
+   "qno": 6,
+   "part": "a",
+   "text": "Write a function to count the number of nodes in the list.",
+   "marks": 4,
+   "topicId": "sll",
+   "confidence": 100,
+   "matched": [
+    "node",
+    "count the number of nodes"
+   ]
+  },
+  {
+   "id": "p2021aug-q17-fx04",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": 3,
+   "qno": 6,
+   "part": "b",
+   "text": "Write a function to perform the following using a circular doubly linked list with header node: (i) insert_front - insert an element at the front end (ii) delete_rear - delete an element from the rear end.",
+   "marks": 8,
+   "topicId": "dll-cll",
+   "confidence": 72,
+   "matched": [
+    "doubly linked",
+    "doubly",
+    "circular doubly",
+    "header node"
+   ]
+  },
+  {
+   "id": "p2021aug-q17-8b5k",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": 3,
+   "qno": 6,
+   "part": "b",
+   "text": "Write a function to add two polynomials using linked list.",
+   "marks": 8,
+   "topicId": "ll-apps",
+   "confidence": 60,
+   "matched": [
+    "add two polynomials"
+   ]
+  },
+  {
+   "id": "p2021aug-q18",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": null,
+   "qno": 7,
+   "part": "a",
+   "text": "Explain the following with suitable example: 4 (i) Binary tree (ii) Binary search tree (iii) Complete binary tree (iv) Skewed tree",
+   "marks": 8,
+   "topicId": "tree-basics",
+   "confidence": 55,
+   "matched": [
+    "tree",
+    "binary tree",
+    "complete binary",
+    "skewed"
+   ]
+  },
+  {
+   "id": "p2021aug-q19",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": null,
+   "qno": 7,
+   "part": "b",
+   "text": "Construct a tree using the given tree traversals: in-order : GDHBAEICF post-order : GHDBIEFCA",
+   "marks": 4,
+   "topicId": "traversals",
+   "confidence": 68,
+   "matched": [
+    "in order",
+    "post order",
+    "traversal",
+    "traversals"
+   ]
+  },
+  {
+   "id": "p2021aug-q20",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": null,
+   "qno": 7,
+   "part": "c",
+   "text": "Write a function to create and search for an element in binary search tree.",
+   "marks": 8,
+   "topicId": "bst",
+   "confidence": 71,
+   "matched": [
+    "binary search tree",
+    "search tree"
+   ]
+  },
+  {
+   "id": "p2021aug-q21",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": null,
+   "qno": 8,
+   "part": "a",
+   "text": "Write a program to insert an element in to binary tree.",
+   "marks": 8,
+   "topicId": "tree-basics",
+   "confidence": 100,
+   "matched": [
+    "tree",
+    "binary tree"
+   ]
+  },
+  {
+   "id": "p2021aug-q22",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": null,
+   "qno": 8,
+   "part": "b",
+   "text": "Write a function to traverse the tree using (i) pre-order (ii) post-order (iii) in-order traversal",
+   "marks": 6,
+   "topicId": "traversals",
+   "confidence": 90,
+   "matched": [
+    "in order",
+    "pre order",
+    "post order",
+    "traversal",
+    "traverse"
+   ]
+  },
+  {
+   "id": "p2021aug-q23",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": null,
+   "qno": 8,
+   "part": "c",
+   "text": "Explain Threaded Binary Tree in detail.",
+   "marks": 6,
+   "topicId": "threaded",
+   "confidence": 68,
+   "matched": [
+    "threaded binary tree",
+    "threaded binary",
+    "threaded"
+   ]
+  },
+  {
+   "id": "p2021aug-q24",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": null,
+   "qno": 9,
+   "part": "a",
+   "text": "Explain the different functions for file operations.",
+   "marks": 6,
+   "topicId": "files",
+   "confidence": 100,
+   "matched": [
+    "file",
+    "file operations"
+   ]
+  },
+  {
+   "id": "p2021aug-q25",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": null,
+   "qno": 9,
+   "part": "b",
+   "text": "Write a program to sort the array elements using radix sort. Show tracing to sort the given array clements increasing order using radix sort.",
+   "marks": 8,
+   "topicId": "sorting",
+   "confidence": 71,
+   "matched": [
+    "sort",
+    "radix"
+   ]
+  },
+  {
+   "id": "p2021aug-q26",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": null,
+   "qno": 9,
+   "part": "c",
+   "text": "Write a function to sort the array elements in increasing order using insertion sort.",
+   "marks": 6,
+   "topicId": "sorting",
+   "confidence": 77,
+   "matched": [
+    "sort",
+    "insertion sort"
+   ]
+  },
+  {
+   "id": "p2021aug-q27",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": null,
+   "qno": 10,
+   "part": "a",
+   "text": "Write a program to print the reachable nodes of a graph from the source node using BFS method.",
+   "marks": 6,
+   "topicId": "graph-traversal",
+   "confidence": 79,
+   "matched": [
+    "bfs",
+    "reachable nodes"
+   ]
+  },
+  {
+   "id": "p2021aug-q28",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": null,
+   "qno": 10,
+   "part": "b",
+   "text": "Write the adjacency matrix and adjacency. List representation for the given graph in Op)",
+   "marks": 6,
+   "topicId": "graphs-rep",
+   "confidence": 100,
+   "matched": [
+    "graph",
+    "adjacency",
+    "adjacency matrix"
+   ]
+  },
+  {
+   "id": "p2021aug-q29",
+   "paperId": "p2021aug",
+   "sessionKey": 4,
+   "sessionLabel": "July/Aug 2021",
+   "code": "18CS32",
+   "module": null,
+   "qno": 10,
+   "part": "c",
+   "text": "Explain hashing in detail.",
+   "marks": 8,
+   "topicId": "hashing",
+   "confidence": 100,
+   "matched": [
+    "hash",
+    "hashing"
+   ]
+  },
+  {
+   "id": "p2023jul-q1",
+   "paperId": "p2023jul",
+   "sessionKey": 5,
+   "sessionLabel": "Jun/Jul 2023",
+   "code": "21CS32",
+   "module": 3,
+   "qno": 5,
+   "part": "a",
+   "text": "Give structure representation in C to create a single linked list. Give C routine to implement following operations on SLL: (i) Create SLL of integer data (ii) Insert a node at rear end (iii) Delete a node from front end (iv) Display all nodes neatly (v) Search fora suitable data in SLL.and display appropriate message.",
+   "marks": 12,
+   "topicId": "sll",
+   "confidence": 84,
+   "matched": [
+    "sll",
+    "linked list",
+    "node",
+    "insert a node",
+    "delete a node"
+   ]
+  },
+  {
+   "id": "p2023jul-q2",
+   "paperId": "p2023jul",
+   "sessionKey": 5,
+   "sessionLabel": "Jun/Jul 2023",
+   "code": "21CS32",
+   "module": 3,
+   "qno": 5,
+   "part": "b",
+   "text": "What is the advantage of a doubly linked list? Give suitable steps to insert a node between A and B (consider A is NULL, B is NULL and A and B are not NULL) in a singly linked list.",
+   "marks": 8,
+   "topicId": "sll",
+   "confidence": 77,
+   "matched": [
+    "singly linked",
+    "singly linked list",
+    "linked list",
+    "node",
+    "insert a node"
+   ]
+  },
+  {
+   "id": "p2023jul-q3",
+   "paperId": "p2023jul",
+   "sessionKey": 5,
+   "sessionLabel": "Jun/Jul 2023",
+   "code": "21CS32",
+   "module": 3,
+   "qno": 6,
+   "part": "a",
+   "text": "Write the node representation of the linked representation of a polynomial. Also give algorithm to perform addition on two polynomials.",
+   "marks": 10,
+   "topicId": "ll-apps",
+   "confidence": 50,
+   "matched": [
+    "linked representation"
+   ]
+  },
+  {
+   "id": "p2023jul-q4",
+   "paperId": "p2023jul",
+   "sessionKey": 5,
+   "sessionLabel": "Jun/Jul 2023",
+   "code": "21CS32",
+   "module": 3,
+   "qno": 6,
+   "part": "b",
+   "text": "Differentiate between SLL, DLL, circular linked list and header linked list. Give algorithm insert anode circular linked list and traverse the Jist.",
+   "marks": 10,
+   "topicId": "dll-cll",
+   "confidence": 50,
+   "matched": [
+    "dll",
+    "circular linked"
+   ]
+  },
+  {
+   "id": "p2023jul-q5",
+   "paperId": "p2023jul",
+   "sessionKey": 5,
+   "sessionLabel": "Jun/Jul 2023",
+   "code": "21CS32",
+   "module": 4,
+   "qno": 7,
+   "part": "a",
+   "text": "Define tree. For the given tree, explain terminologies and write the answer: (i) Degree (ii) Non terminal (iii) Sibling (iv) Ancestor (v) Level (vi) Height gas",
+   "marks": 6,
+   "topicId": "tree-basics",
+   "confidence": 100,
+   "matched": [
+    "tree",
+    "sibling",
+    "ancestor"
+   ]
+  },
+  {
+   "id": "p2023jul-q6",
+   "paperId": "p2023jul",
+   "sessionKey": 5,
+   "sessionLabel": "Jun/Jul 2023",
+   "code": "21CS32",
+   "module": 4,
+   "qno": 7,
+   "part": "b",
+   "text": "Give C routine to create BST for the data 12, 0, —90, 5, 3,10, 0, 8, 18. Give 3 traversals of BST constructed from above data.",
+   "marks": 7,
+   "topicId": "traversals",
+   "confidence": 67,
+   "matched": [
+    "traversal",
+    "traversals"
+   ]
+  },
+  {
+   "id": "p2023jul-q7",
+   "paperId": "p2023jul",
+   "sessionKey": 5,
+   "sessionLabel": "Jun/Jul 2023",
+   "code": "21CS32",
+   "module": 4,
+   "qno": 7,
+   "part": "c",
+   "text": "Given in order sequence DJHBEAFICG and post order sequence JHDEBIFGCA, construct binary tree and give pre-order traversal.",
+   "marks": 7,
+   "topicId": "expr-tree",
+   "confidence": 55,
+   "matched": [
+    "construct binary tree",
+    "in order sequence",
+    "post order sequence"
+   ]
+  },
+  {
+   "id": "p2023jul-q8",
+   "paperId": "p2023jul",
+   "sessionKey": 5,
+   "sessionLabel": "Jun/Jul 2023",
+   "code": "21CS32",
+   "module": 4,
+   "qno": 8,
+   "part": "a",
+   "text": "Give array and linked-list representation for the binary tree.",
+   "marks": 6,
+   "topicId": "tree-basics",
+   "confidence": 64,
+   "matched": [
+    "tree",
+    "binary tree"
+   ]
+  },
+  {
+   "id": "p2023jul-q9",
+   "paperId": "p2023jul",
+   "sessionKey": 5,
+   "sessionLabel": "Jun/Jul 2023",
+   "code": "21CS32",
+   "module": 4,
+   "qno": 8,
+   "part": "b",
+   "text": "Write iterative and recursive search function to search a key in BST.",
+   "marks": 8,
+   "topicId": "bst",
+   "confidence": 81,
+   "matched": [
+    "bst",
+    "search function to search a key"
+   ]
+  },
+  {
+   "id": "p2023jul-q10",
+   "paperId": "p2023jul",
+   "sessionKey": 5,
+   "sessionLabel": "Jun/Jul 2023",
+   "code": "21CS32",
+   "module": 4,
+   "qno": 8,
+   "part": "c",
+   "text": "Draw a binary tree for the following expression 3 + 4 * (7— 6) /4 + 3. Traverse the tree and obtain pre-order and post order expression.",
+   "marks": 6,
+   "topicId": "traversals",
+   "confidence": 62,
+   "matched": [
+    "pre order",
+    "post order",
+    "traverse"
+   ]
+  },
+  {
+   "id": "p2023jul-q11",
+   "paperId": "p2023jul",
+   "sessionKey": 5,
+   "sessionLabel": "Jun/Jul 2023",
+   "code": "21CS32",
+   "module": 5,
+   "qno": 9,
+   "part": "a",
+   "text": "For the given graph show adjacency matrix and adjacency list representation. ~ Cae l)",
+   "marks": 6,
+   "topicId": "graphs-rep",
+   "confidence": 100,
+   "matched": [
+    "graph",
+    "adjacency",
+    "adjacency matrix",
+    "adjacency list"
+   ]
+  },
+  {
+   "id": "p2023jul-q12-4eom",
+   "paperId": "p2023jul",
+   "sessionKey": 5,
+   "sessionLabel": "Jun/Jul 2023",
+   "code": "21CS32",
+   "module": 5,
+   "qno": 9,
+   "part": "b",
+   "text": "Write BFS and DFS algorithms for graph traversal.",
+   "marks": 10,
+   "topicId": "graph-traversal",
+   "confidence": 82,
+   "matched": [
+    "bfs",
+    "dfs",
+    "graph traversal"
+   ]
+  },
+  {
+   "id": "p2023jul-q12-flcm",
+   "paperId": "p2023jul",
+   "sessionKey": 5,
+   "sessionLabel": "Jun/Jul 2023",
+   "code": "21CS32",
+   "module": 5,
+   "qno": 9,
+   "part": "b",
+   "text": "Write a note on AVL tree.",
+   "marks": 4,
+   "topicId": "balanced",
+   "confidence": 79,
+   "matched": [
+    "avl",
+    "avl tree"
+   ]
+  },
+  {
+   "id": "p2023jul-q13",
+   "paperId": "p2023jul",
+   "sessionKey": 5,
+   "sessionLabel": "Jun/Jul 2023",
+   "code": "21CS32",
+   "module": 5,
+   "qno": 10,
+   "part": "a",
+   "text": "What is hashing? Explain different hashing function with suitable numerical example.",
+   "marks": 8,
+   "topicId": "hashing",
+   "confidence": 100,
+   "matched": [
+    "hash",
+    "hashing"
+   ]
+  },
+  {
+   "id": "p2023jul-q14",
+   "paperId": "p2023jul",
+   "sessionKey": 5,
+   "sessionLabel": "Jun/Jul 2023",
+   "code": "21CS32",
+   "module": 5,
+   "qno": 10,
+   "part": "b",
+   "text": "What is‘collision? Explain the method to resolve collision with suitable algorithm of liner probing, Insert keys 72, 27, 36, 24363)81, 92, 101 into table [size",
+   "marks": 8,
+   "topicId": "hashing",
+   "confidence": 100,
+   "matched": [
+    "collision"
+   ]
+  },
+  {
+   "id": "p2023jul-q15",
+   "paperId": "p2023jul",
+   "sessionKey": 5,
+   "sessionLabel": "Jun/Jul 2023",
+   "code": "21CS32",
+   "module": 5,
+   "qno": 10,
+   "part": "c",
+   "text": "Write a note on B-tree.",
+   "marks": 4,
+   "topicId": "balanced",
+   "confidence": 70,
+   "matched": [
+    "b tree"
+   ]
+  },
+  {
+   "id": "p2023dec-q1",
+   "paperId": "p2023dec",
+   "sessionKey": 6,
+   "sessionLabel": "Dec 2023/Jan 2024",
+   "code": "21CS32",
+   "module": 1,
+   "qno": 1,
+   "part": "a",
+   "text": "What is data structure? Explain‘in detail classification of data structures with example.",
+   "marks": 10,
+   "topicId": "ds-basics",
+   "confidence": 80,
+   "matched": [
+    "data structure",
+    "data structures",
+    "classification of data"
+   ]
+  },
+  {
+   "id": "p2023dec-q2",
+   "paperId": "p2023dec",
+   "sessionKey": 6,
+   "sessionLabel": "Dec 2023/Jan 2024",
+   "code": "21CS32",
+   "module": 1,
+   "qno": 1,
+   "part": "b",
+   "text": "Write an algorithm for inserting and deleting an element at a given location in an array and a2 implement the same in “C’ language.",
+   "marks": 10,
+   "topicId": "arrays",
+   "confidence": 100,
+   "matched": [
+    "array"
+   ]
+  },
+  {
+   "id": "p2023dec-q3",
+   "paperId": "p2023dec",
+   "sessionKey": 6,
+   "sessionLabel": "Dec 2023/Jan 2024",
+   "code": "21CS32",
+   "module": 1,
+   "qno": 2,
+   "part": "a",
+   "text": "Explain the nested.structures with an example of a ‘C’ program.",
+   "marks": 7,
+   "topicId": "struct-union",
+   "confidence": 100,
+   "matched": [
+    "structure",
+    "structures"
+   ]
+  },
+  {
+   "id": "p2023dec-q4",
+   "paperId": "p2023dec",
+   "sessionKey": 6,
+   "sessionLabel": "Dec 2023/Jan 2024",
+   "code": "21CS32",
+   "module": 1,
+   "qno": 2,
+   "part": "b",
+   "text": "What are self-referential structures?",
+   "marks": 3,
+   "topicId": "struct-union",
+   "confidence": 100,
+   "matched": [
+    "structure",
+    "structures",
+    "self referential"
+   ]
+  },
+  {
+   "id": "p2023dec-q5",
+   "paperId": "p2023dec",
+   "sessionKey": 6,
+   "sessionLabel": "Dec 2023/Jan 2024",
+   "code": "21CS32",
+   "module": 1,
+   "qno": 2,
+   "part": "c",
+   "text": "Explain *C’ library functions for memory allocation/deallocation functions with example.",
+   "marks": 10,
+   "topicId": "pointers-dma",
+   "confidence": 100,
+   "matched": [
+    "memory allocation"
+   ]
+  },
+  {
+   "id": "p2023dec-q6",
+   "paperId": "p2023dec",
+   "sessionKey": 6,
+   "sessionLabel": "Dec 2023/Jan 2024",
+   "code": "21CS32",
+   "module": 2,
+   "qno": 3,
+   "part": "a",
+   "text": "What is stack? Explain basic operations of stack with algorithm. pas",
+   "marks": 5,
+   "topicId": "stack-adts",
+   "confidence": 100,
+   "matched": [
+    "stack"
+   ]
+  },
+  {
+   "id": "p2023dec-q7",
+   "paperId": "p2023dec",
+   "sessionKey": 6,
+   "sessionLabel": "Dec 2023/Jan 2024",
+   "code": "21CS32",
+   "module": 2,
+   "qno": 3,
+   "part": "b",
+   "text": "Write ‘C’ program to implement stack using array. 3 prog p g artay",
+   "marks": 5,
+   "topicId": "stack-adts",
+   "confidence": 85,
+   "matched": [
+    "stack",
+    "stack using array"
+   ]
+  },
+  {
+   "id": "p2023dec-q8",
+   "paperId": "p2023dec",
+   "sessionKey": 6,
+   "sessionLabel": "Dec 2023/Jan 2024",
+   "code": "21CS32",
+   "module": 2,
+   "qno": 3,
+   "part": "c",
+   "text": "Write an algorithm to convert an infix notation to post fix notation to post fix notation and apply the algorithm for the following infix expression to convert it into post fix. pply g 8 Pp I A-—(B/C+(D%E*F)/G)*H. os 2s",
+   "marks": 10,
+   "topicId": "stack-expressions",
+   "confidence": 100,
+   "matched": [
+    "infix",
+    "post fix",
+    "convert"
+   ]
+  },
+  {
+   "id": "p2023dec-q9",
+   "paperId": "p2023dec",
+   "sessionKey": 6,
+   "sessionLabel": "Dec 2023/Jan 2024",
+   "code": "21CS32",
+   "module": 2,
+   "qno": 4,
+   "part": "a",
+   "text": "What is queue? Explain basic operations of queue with algorithm.",
+   "marks": 6,
+   "topicId": "queue",
+   "confidence": 100,
+   "matched": [
+    "queue"
+   ]
+  },
+  {
+   "id": "p2023dec-q10",
+   "paperId": "p2023dec",
+   "sessionKey": 6,
+   "sessionLabel": "Dec 2023/Jan 2024",
+   "code": "21CS32",
+   "module": 2,
+   "qno": 4,
+   "part": "b",
+   "text": "Write ‘C’ program to implement linear queue using array.",
+   "marks": 7,
+   "topicId": "queue",
+   "confidence": 56,
+   "matched": [
+    "queue"
+   ]
+  },
+  {
+   "id": "p2023dec-q11",
+   "paperId": "p2023dec",
+   "sessionKey": 6,
+   "sessionLabel": "Dec 2023/Jan 2024",
+   "code": "21CS32",
+   "module": 2,
+   "qno": 5,
+   "part": "c",
+   "text": "Explain-different types of queues with example.",
+   "marks": 7,
+   "topicId": "queue",
+   "confidence": 100,
+   "matched": [
+    "queue",
+    "queues"
+   ]
+  },
+  {
+   "id": "p2023dec-q12",
+   "paperId": "p2023dec",
+   "sessionKey": 6,
+   "sessionLabel": "Dec 2023/Jan 2024",
+   "code": "21CS32",
+   "module": 2,
+   "qno": 5,
+   "part": "a",
+   "text": "What are linked lists? Explain with algorithm inserting a new node in a linked list for the ‘following cases: Case | : The new node is inserted at the beginning. 23 Case 2 : The new node after a given node.",
+   "marks": 10,
+   "topicId": "sll",
+   "confidence": 100,
+   "matched": [
+    "linked list",
+    "linked lists",
+    "node"
+   ]
+  },
+  {
+   "id": "p2023dec-q13",
+   "paperId": "p2023dec",
+   "sessionKey": 6,
+   "sessionLabel": "Dec 2023/Jan 2024",
+   "code": "21CS32",
+   "module": 2,
+   "qno": 5,
+   "part": "b",
+   "text": "What are circular linked lists? Explain with algorithm deleting a node from a circular linked list for the following cases: Case 1: the first node. Case 2: the last node.",
+   "marks": 10,
+   "topicId": "sll",
+   "confidence": 71,
+   "matched": [
+    "linked list",
+    "linked lists",
+    "node"
+   ]
+  },
+  {
+   "id": "p2023dec-q14",
+   "paperId": "p2023dec",
+   "sessionKey": 6,
+   "sessionLabel": "Dec 2023/Jan 2024",
+   "code": "21CS32",
+   "module": 2,
+   "qno": 6,
+   "part": "a",
+   "text": "Represent polynomial using linked list and explain addition of two polynomial with 5 algorithm.",
+   "marks": 10,
+   "topicId": "ll-apps",
+   "confidence": 60,
+   "matched": [
+    "polynomial using linked"
+   ]
+  },
+  {
+   "id": "p2023dec-q15",
+   "paperId": "p2023dec",
+   "sessionKey": 6,
+   "sessionLabel": "Dec 2023/Jan 2024",
+   "code": "21CS32",
+   "module": 2,
+   "qno": 6,
+   "part": "b",
+   "text": "Write a ‘C’ program to implement stack using linked list.",
+   "marks": 10,
+   "topicId": "stack-adts",
+   "confidence": 71,
+   "matched": [
+    "stack",
+    "stack using linked"
+   ]
+  },
+  {
+   "id": "p2023dec-q16",
+   "paperId": "p2023dec",
+   "sessionKey": 6,
+   "sessionLabel": "Dec 2023/Jan 2024",
+   "code": "21CS32",
+   "module": 4,
+   "qno": 7,
+   "part": "a",
+   "text": "What are binary trees? Explain the linked representation of binary tree.",
+   "marks": 8,
+   "topicId": "tree-basics",
+   "confidence": 70,
+   "matched": [
+    "tree",
+    "trees",
+    "binary tree"
+   ]
+  },
+  {
+   "id": "p2023dec-q17",
+   "paperId": "p2023dec",
+   "sessionKey": 6,
+   "sessionLabel": "Dec 2023/Jan 2024",
+   "code": "21CS32",
+   "module": 4,
+   "qno": 7,
+   "part": "b",
+   "text": "What is binary search tree? Construct the binary tree for the following expression: exp = ((a+b)—(c*d))%((e a f)/(g—h)).",
+   "marks": 7,
+   "topicId": "bst",
+   "confidence": 63,
+   "matched": [
+    "binary search tree",
+    "search tree"
+   ]
+  },
+  {
+   "id": "p2023dec-q18",
+   "paperId": "p2023dec",
+   "sessionKey": 6,
+   "sessionLabel": "Dec 2023/Jan 2024",
+   "code": "21CS32",
+   "module": 4,
+   "qno": 7,
+   "part": "c",
+   "text": "Write applications of trees.",
+   "marks": 5,
+   "topicId": "tree-basics",
+   "confidence": 100,
+   "matched": [
+    "tree",
+    "trees"
+   ]
+  },
+  {
+   "id": "p2023dec-q19",
+   "paperId": "p2023dec",
+   "sessionKey": 6,
+   "sessionLabel": "Dec 2023/Jan 2024",
+   "code": "21CS32",
+   "module": 4,
+   "qno": 8,
+   "part": "a",
+   "text": "Explain pre-order and in-order traversal with‘example and also write algorithm.",
+   "marks": 10,
+   "topicId": "traversals",
+   "confidence": 100,
+   "matched": [
+    "in order",
+    "pre order",
+    "traversal"
+   ]
+  },
+  {
+   "id": "p2023dec-q20",
+   "paperId": "p2023dec",
+   "sessionKey": 6,
+   "sessionLabel": "Dec 2023/Jan 2024",
+   "code": "21CS32",
+   "module": 4,
+   "qno": 8,
+   "part": "b",
+   "text": "Explain inserting and deleting a new node in a binary search tree with algorithm.",
+   "marks": 10,
+   "topicId": "bst",
+   "confidence": 76,
+   "matched": [
+    "binary search tree",
+    "search tree"
+   ]
+  },
+  {
+   "id": "p2023dec-q21",
+   "paperId": "p2023dec",
+   "sessionKey": 6,
+   "sessionLabel": "Dec 2023/Jan 2024",
+   "code": "21CS32",
+   "module": 5,
+   "qno": 9,
+   "part": "a",
+   "text": "What are AVL trees? Explain operations on AVL trees with example.",
+   "marks": 10,
+   "topicId": "balanced",
+   "confidence": 65,
+   "matched": [
+    "avl",
+    "avl tree"
+   ]
+  },
+  {
+   "id": "p2023dec-q22",
+   "paperId": "p2023dec",
+   "sessionKey": 6,
+   "sessionLabel": "Dec 2023/Jan 2024",
+   "code": "21CS32",
+   "module": 5,
+   "qno": 9,
+   "part": "b",
+   "text": "What are red-black trees? Explain operations on red-black trees with example.",
+   "marks": 10,
+   "topicId": "balanced",
+   "confidence": 53,
+   "matched": [
+    "red black"
+   ]
+  },
+  {
+   "id": "p2023dec-q23",
+   "paperId": "p2023dec",
+   "sessionKey": 6,
+   "sessionLabel": "Dec 2023/Jan 2024",
+   "code": "21CS32",
+   "module": 5,
+   "qno": 10,
+   "part": "a",
+   "text": "Explain the graph representation using adjacency matrix.",
+   "marks": 5,
+   "topicId": "graphs-rep",
+   "confidence": 100,
+   "matched": [
+    "graph",
+    "adjacency",
+    "adjacency matrix"
+   ]
+  },
+  {
+   "id": "p2023dec-q24",
+   "paperId": "p2023dec",
+   "sessionKey": 6,
+   "sessionLabel": "Dec 2023/Jan 2024",
+   "code": "21CS32",
+   "module": 5,
+   "qno": 10,
+   "part": "b",
+   "text": "Explain the two standard graph traversal algorithms in detail with example.",
+   "marks": 10,
+   "topicId": "graph-traversal",
+   "confidence": 67,
+   "matched": [
+    "graph traversal"
+   ]
+  },
+  {
+   "id": "p2023dec-q25",
+   "paperId": "p2023dec",
+   "sessionKey": 6,
+   "sessionLabel": "Dec 2023/Jan 2024",
+   "code": "21CS32",
+   "module": 5,
+   "qno": 10,
+   "part": "c",
+   "text": "Explain different hash functions with example. eae",
+   "marks": 5,
+   "topicId": "hashing",
+   "confidence": 100,
+   "matched": [
+    "hash",
+    "hash function"
+   ]
+  },
+  {
+   "id": "p2024dec-q1",
+   "paperId": "p2024dec",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "code": "BCS304",
+   "module": null,
+   "qno": 2,
+   "part": "a",
+   "text": "Define Data Structures. Explain the classification of data structures with a neat diagram.",
+   "marks": 8,
+   "topicId": "ds-basics",
+   "confidence": 80,
+   "matched": [
+    "data structure",
+    "data structures",
+    "classification of data"
+   ]
+  },
+  {
+   "id": "p2024dec-q2",
+   "paperId": "p2024dec",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "code": "BCS304",
+   "module": null,
+   "qno": 2,
+   "part": "b",
+   "text": "Write a C Functions to implement pop , push and display operations for stacks using assays.",
+   "marks": 7,
+   "topicId": "stack-adts",
+   "confidence": 100,
+   "matched": [
+    "stack",
+    "stacks",
+    "push",
+    "pop",
+    "display operations for stacks"
+   ]
+  },
+  {
+   "id": "p2024dec-q3",
+   "paperId": "p2024dec",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "code": "BCS304",
+   "module": null,
+   "qno": 2,
+   "part": "c",
+   "text": "Differentiate structures and unions.",
+   "marks": 5,
+   "topicId": "struct-union",
+   "confidence": 100,
+   "matched": [
+    "structure",
+    "structures",
+    "union",
+    "unions"
+   ]
+  },
+  {
+   "id": "p2024dec-q4",
+   "paperId": "p2024dec",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "code": "BCS304",
+   "module": 1,
+   "qno": 2,
+   "part": "a",
+   "text": "Write an algorithm to evaluate a postfix expression and apply the same for the given postfix expression.",
+   "marks": 7,
+   "topicId": "stack-expressions",
+   "confidence": 100,
+   "matched": [
+    "postfix",
+    "evaluate a postfix"
+   ]
+  },
+  {
+   "id": "p2024dec-q5-g394",
+   "paperId": "p2024dec",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "code": "BCS304",
+   "module": 1,
+   "qno": 2,
+   "part": "b",
+   "text": "Explain the dynamic memory allocation function in detail.",
+   "marks": 8,
+   "topicId": "pointers-dma",
+   "confidence": 100,
+   "matched": [
+    "dynamic memory",
+    "memory allocation"
+   ]
+  },
+  {
+   "id": "p2024dec-q5-lq8x",
+   "paperId": "p2024dec",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "code": "BCS304",
+   "module": 1,
+   "qno": 2,
+   "part": "b",
+   "text": "What is a sparse matrix? Give the triplet form of a given matrix and find its transpose.",
+   "marks": 5,
+   "topicId": "sparse-poly",
+   "confidence": 100,
+   "matched": [
+    "sparse matrix",
+    "triplet",
+    "transpose"
+   ]
+  },
+  {
+   "id": "p2024dec-q6",
+   "paperId": "p2024dec",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "code": "BCS304",
+   "module": 2,
+   "qno": 3,
+   "part": "a",
+   "text": "Define Queue. Discuss how to represent a queue using dynamic assays.",
+   "marks": 8,
+   "topicId": "queue",
+   "confidence": 100,
+   "matched": [
+    "queue"
+   ]
+  },
+  {
+   "id": "p2024dec-q7",
+   "paperId": "p2024dec",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "code": "BCS304",
+   "module": 2,
+   "qno": 3,
+   "part": "b",
+   "text": "Write a C Function to implement insertion ( ) , deletion ( ) and display ( ) operations on circular queue.",
+   "marks": 6,
+   "topicId": "queue",
+   "confidence": 100,
+   "matched": [
+    "queue",
+    "circular queue"
+   ]
+  },
+  {
+   "id": "p2024dec-q8",
+   "paperId": "p2024dec",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "code": "BCS304",
+   "module": 2,
+   "qno": 3,
+   "part": "c",
+   "text": "Write a note on Multiple stacks and queues with suitable diagram.",
+   "marks": 6,
+   "topicId": "stack-adts",
+   "confidence": 68,
+   "matched": [
+    "stack",
+    "stacks",
+    "multiple stacks"
+   ]
+  },
+  {
+   "id": "p2024dec-q9",
+   "paperId": "p2024dec",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "code": "BCS304",
+   "module": 2,
+   "qno": 4,
+   "part": "a",
+   "text": "What is a linked list? Explain the different types of linked list with neat diagram.",
+   "marks": 6,
+   "topicId": "sll",
+   "confidence": 100,
+   "matched": [
+    "linked list"
+   ]
+  },
+  {
+   "id": "p2024dec-q10",
+   "paperId": "p2024dec",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "code": "BCS304",
+   "module": 2,
+   "qno": 4,
+   "part": "b",
+   "text": "Write a C function for the following on singly linked list with example : i) Insert a node of the beginning ii) Delete a node at the front iii) Display.",
+   "marks": 8,
+   "topicId": "sll",
+   "confidence": 90,
+   "matched": [
+    "singly linked",
+    "singly linked list",
+    "linked list",
+    "node",
+    "insert a node",
+    "delete a node"
+   ]
+  },
+  {
+   "id": "p2024dec-q11",
+   "paperId": "p2024dec",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "code": "BCS304",
+   "module": 2,
+   "qno": 4,
+   "part": "c",
+   "text": "Write the C function to add two polynomials.",
+   "marks": 6,
+   "topicId": "ll-apps",
+   "confidence": 55,
+   "matched": [
+    "add two polynomials"
+   ]
+  },
+  {
+   "id": "p2024dec-q12",
+   "paperId": "p2024dec",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "code": "BCS304",
+   "module": 3,
+   "qno": 5,
+   "part": "a",
+   "text": "Discuss how binary trees are represented using : i) Assay ii) Linked list.",
+   "marks": 6,
+   "topicId": "tree-basics",
+   "confidence": 60,
+   "matched": [
+    "tree",
+    "trees",
+    "binary tree"
+   ]
+  },
+  {
+   "id": "p2024dec-q13",
+   "paperId": "p2024dec",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "code": "BCS304",
+   "module": 3,
+   "qno": 5,
+   "part": "b",
+   "text": "Define Threaded binary tree. Discuss In – threaded binary tree.",
+   "marks": 6,
+   "topicId": "threaded",
+   "confidence": 74,
+   "matched": [
+    "threaded binary tree",
+    "threaded binary",
+    "threaded",
+    "in threaded"
+   ]
+  },
+  {
+   "id": "p2024dec-q14",
+   "paperId": "p2024dec",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "code": "BCS304",
+   "module": 3,
+   "qno": 5,
+   "part": "c",
+   "text": "Write the C function for the following additional list operation : i) Inverting Singly linked list ii) Concatenating Singly linked list.",
+   "marks": 8,
+   "topicId": "sll",
+   "confidence": 78,
+   "matched": [
+    "singly linked",
+    "singly linked list",
+    "linked list"
+   ]
+  },
+  {
+   "id": "p2024dec-q15",
+   "paperId": "p2024dec",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "code": "BCS304",
+   "module": 3,
+   "qno": 6,
+   "part": "a",
+   "text": "Discuss Inorder , Preorder , Postorder and Level order traversal with suitable function for each.",
+   "marks": 8,
+   "topicId": "traversals",
+   "confidence": 100,
+   "matched": [
+    "inorder",
+    "preorder",
+    "postorder",
+    "level order",
+    "traversal"
+   ]
+  },
+  {
+   "id": "p2024dec-q16-46cz",
+   "paperId": "p2024dec",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "code": "BCS304",
+   "module": 3,
+   "qno": 6,
+   "part": "b",
+   "text": "Define threaded binary tree. Construct a threaded binary tree for the following elements: A, B, C, D, E, F, G, H, I.",
+   "marks": 6,
+   "topicId": "threaded",
+   "confidence": 68,
+   "matched": [
+    "threaded binary tree",
+    "threaded binary",
+    "threaded"
+   ]
+  },
+  {
+   "id": "p2024dec-q16-4a00",
+   "paperId": "p2024dec",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "code": "BCS304",
+   "module": 3,
+   "qno": 6,
+   "part": "b",
+   "text": "Write a C function for the following: (i) Insert a node at the beginning of a doubly linked list. (ii) Delete a node at the end of a doubly linked list.",
+   "marks": 6,
+   "topicId": "sll",
+   "confidence": 73,
+   "matched": [
+    "linked list",
+    "node",
+    "insert a node",
+    "delete a node"
+   ]
+  },
+  {
+   "id": "p2024dec-q17",
+   "paperId": "p2024dec",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "code": "BCS304",
+   "module": 4,
+   "qno": 7,
+   "part": "a",
+   "text": "Define Forest , Transform the forest into a binary tree and traverse using inorder , preorder and postorder traversal with an example.",
+   "marks": 8,
+   "topicId": "traversals",
+   "confidence": 58,
+   "matched": [
+    "inorder",
+    "preorder",
+    "postorder",
+    "traversal",
+    "traverse"
+   ]
+  },
+  {
+   "id": "p2024dec-q18",
+   "paperId": "p2024dec",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "code": "BCS304",
+   "module": 4,
+   "qno": 7,
+   "part": "b",
+   "text": "Define Binary search tree. Construct a binary search tree for the following elements: 100, 85, 45, 55, 120, 20, 70, 90, 115, 65, 130, 145.",
+   "marks": 6,
+   "topicId": "bst",
+   "confidence": 76,
+   "matched": [
+    "binary search tree",
+    "search tree"
+   ]
+  },
+  {
+   "id": "p2024dec-q19",
+   "paperId": "p2024dec",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "code": "BCS304",
+   "module": 4,
+   "qno": 7,
+   "part": "c",
+   "text": "Discuss Selection tree with an example.",
+   "marks": 6,
+   "topicId": "forests",
+   "confidence": 70,
+   "matched": [
+    "selection tree"
+   ]
+  },
+  {
+   "id": "p2024dec-q20",
+   "paperId": "p2024dec",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "code": "BCS304",
+   "module": 4,
+   "qno": 8,
+   "part": "a",
+   "text": "Define Graph. Explain adjacency matrix and adjacency list representation with an example.",
+   "marks": 8,
+   "topicId": "graphs-rep",
+   "confidence": 100,
+   "matched": [
+    "graph",
+    "adjacency",
+    "adjacency matrix",
+    "adjacency list"
+   ]
+  },
+  {
+   "id": "p2024dec-q21",
+   "paperId": "p2024dec",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "code": "BCS304",
+   "module": 4,
+   "qno": 8,
+   "part": "b",
+   "text": "Define the following terminology with example : i) Digraph ii) Weighted graph iii) Self loop iv) Connected graph.",
+   "marks": 6,
+   "topicId": "graphs-rep",
+   "confidence": 100,
+   "matched": [
+    "graph",
+    "digraph",
+    "weighted graph",
+    "self loop",
+    "connected graph"
+   ]
+  },
+  {
+   "id": "p2024dec-q22",
+   "paperId": "p2024dec",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "code": "BCS304",
+   "module": 4,
+   "qno": 8,
+   "part": "c",
+   "text": "Briefly explain about Elementary graph operations.",
+   "marks": 6,
+   "topicId": "graphs-rep",
+   "confidence": 100,
+   "matched": [
+    "graph",
+    "elementary graph operation"
+   ]
+  },
+  {
+   "id": "p2024dec-q23",
+   "paperId": "p2024dec",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "code": "BCS304",
+   "module": 5,
+   "qno": 9,
+   "part": "a",
+   "text": "Explain in detail about Static and Dynamic Hashing.",
+   "marks": 6,
+   "topicId": "hashing",
+   "confidence": 100,
+   "matched": [
+    "hash",
+    "hashing",
+    "static and dynamic hashing"
+   ]
+  },
+  {
+   "id": "p2024dec-q24",
+   "paperId": "p2024dec",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "code": "BCS304",
+   "module": 5,
+   "qno": 9,
+   "part": "b",
+   "text": "What is Collision? What are the methods to resolve collision?",
+   "marks": 7,
+   "topicId": "hashing",
+   "confidence": 100,
+   "matched": [
+    "collision"
+   ]
+  },
+  {
+   "id": "p2024dec-q25",
+   "paperId": "p2024dec",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "code": "BCS304",
+   "module": 5,
+   "qno": 9,
+   "part": "c",
+   "text": "Explain Priority queue with the help of an examples.",
+   "marks": 7,
+   "topicId": "priority-queue",
+   "confidence": 70,
+   "matched": [
+    "priority queue"
+   ]
+  },
+  {
+   "id": "p2024dec-q26",
+   "paperId": "p2024dec",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "code": "BCS304",
+   "module": 5,
+   "qno": 10,
+   "part": "a",
+   "text": "Define Hashing. Explain different hashing functions with suitable examples.",
+   "marks": 12,
+   "topicId": "hashing",
+   "confidence": 100,
+   "matched": [
+    "hash",
+    "hashing"
+   ]
+  },
+  {
+   "id": "p2024dec-q27",
+   "paperId": "p2024dec",
+   "sessionKey": 7,
+   "sessionLabel": "Dec 2024/Jan 2025",
+   "code": "BCS304",
+   "module": 5,
+   "qno": 10,
+   "part": "b",
+   "text": "Write short note on : i) Leftist trees ii) Optimal binary search tree.",
+   "marks": 8,
+   "topicId": "bst",
+   "confidence": 71,
+   "matched": [
+    "binary search tree",
+    "search tree"
+   ]
+  }
+ ]
+}
