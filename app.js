@@ -61,7 +61,8 @@
       const tagged = data.questions.map(function (q) {
         const t = core.tagQuestion(q);
         const out = Object.assign({}, q);
-        out.topicId = q.topicId || t.topicId;
+        out.topicId = t.topicId;
+        out.confidence = t.confidence;
         out.tag = t;
         return out;
       });
@@ -127,8 +128,9 @@
 
   function renderRanking(ranked, set) {
     const t = ranked.totals;
-    $('ranking-sub').textContent = t.papers + ' papers · ' + t.questions + ' questions · ' +
-      ranked.rows.length + ' topics ranked' + (t.untagged ? ' · ' + t.untagged + ' untagged' : '');
+    $('ranking-sub').textContent = t.papers + ' papers · ' + t.questions + ' questions counted · ' +
+      ranked.rows.length + ' topics ranked' +
+      (ranked.needsReview.length ? ' · ' + ranked.needsReview.length + ' held back for review below' : '');
 
     const body = $('rank-body');
     body.innerHTML = ranked.rows.map(function (r) {
@@ -138,7 +140,7 @@
       return '<tr class="row" data-topic="' + esc(r.topicId) + '">' +
         '<td class="rank-no">' + r.rank + '</td>' +
         '<td><span class="topic-name">' + esc(r.topic.name) + '</span>' +
-        '<span class="topic-mod">M' + r.topic.module + '</span></td>' +
+        '<span class="topic-mod" title="Module the question sat in on that paper">' + esc(r.moduleLabel || ('M' + r.topic.module)) + '</span></td>' +
         '<td class="col-bar"><div class="bar"><span style="width:' + Math.max(2, Math.round(r.score * 100)) + '%"></span></div>' +
         '<div class="bar-score">' + r.score.toFixed(3) + '</div></td>' +
         '<td class="num">' + r.count + '</td>' +
@@ -160,6 +162,46 @@
     });
     if (state.openTopic) renderEvidence(ranked);
     else $('evidence-panel').hidden = true;
+    renderReview(ranked);
+  }
+
+  function renderReview(ranked) {
+    const list = ranked.needsReview || [];
+    $('review-sub').textContent = list.length
+      ? list.length + ' question' + (list.length === 1 ? '' : 's') + ' matched a topic below ' +
+        ranked.reviewThreshold + '%. They are left out of the ranking until someone picks a topic — ' +
+        'a phrase matcher is not allowed to guess quietly.'
+      : 'Nothing held back: every question matched a topic at ' + ranked.reviewThreshold + '% or better.';
+
+    $('review-body').innerHTML = list.map(function (q) {
+      const opts = '<option value="">— pick a topic —</option>' + core.TAXONOMY.topics.map(function (t) {
+        return '<option value="' + esc(t.id) + '"' + (t.id === q.topicId ? ' selected' : '') + '>' + esc(t.name) + '</option>';
+      }).join('');
+      const guess = q.topicId ? core.TOPIC_BY_ID[q.topicId] : null;
+      return '<div class="review-item" data-q="' + esc(q.id) + '">' +
+        '<div><div class="review-text">' + esc(q.text) + '</div>' +
+        '<div class="review-meta"><b>' + esc(q.sessionLabel) + '</b>' +
+        '<span>' + (q.marks != null ? q.marks + ' marks' : 'marks not printed') + '</span>' +
+        '<span class="conf conf-lo">' + q.confidence + '% match</span>' +
+        '<span>best guess: ' + esc(guess ? guess.name : 'none') + '</span></div></div>' +
+        '<div><select class="tag-select" aria-label="Pick a topic">' + opts + '</select></div></div>';
+    }).join('');
+
+    $('review-body').querySelectorAll('.tag-select').forEach(function (sel) {
+      sel.addEventListener('change', function () {
+        if (!sel.value) return;
+        const id = sel.closest('.review-item').dataset.q;
+        const set = activeSet();
+        const q = set.questions.filter(function (x) { return x.id === id; })[0];
+        if (!q) return;
+        q.topicId = sel.value;
+        q.confidence = 100;
+        q.tag = q.tag || {};
+        q.tag.matched = ['set by you'];
+        q.tag.confidence = 100;
+        renderAll();
+      });
+    });
   }
 
   function renderEvidence(ranked) {
