@@ -79,8 +79,8 @@
       },
       {
         id: 'dll-cll', name: 'Doubly & circular linked lists', module: 3,
-        keywords: ['doubly linked', 'doubly', 'dll', 'circular linked', 'circular doubly', 'cll', 'header node',
-          'circular list']
+        keywords: ['doubly linked list', 'doubly linked', 'doubly', 'dll', 'circular linked list', 'circular linked',
+          'circular doubly', 'cll', 'header node', 'circular list', 'circular', 'single linked list']
       },
       {
         id: 'll-apps', name: 'Linked list applications (polynomials, stacks/queues on lists)', module: 3,
@@ -151,6 +151,28 @@
     ]
   };
 
+  // Terms that pull a question away from a topic it would otherwise over-claim.
+  // "linked list" alone is not enough to be a singly linked list question.
+  const EXCLUDES = {
+    'sll': ['doubly', 'circular', 'sparse matrix', 'polynomial', 'queue', 'stack using', 'header node'],
+    'll-apps': ['sparse matrix'],
+    'stack-adts': ['postfix', 'infix', 'prefix', 'evaluate'],
+    'stack-expressions': ['priority queue'],
+    'queue': ['priority queue', 'stack'],
+    'tree-basics': ['threaded', 'binary search tree', 'bst', 'traversal', 'inorder', 'preorder',
+      'postorder', 'avl', 'red black', 'expression tree', 'forest', 'selection tree', 'construct a tree'],
+    'traversals': ['threaded', 'binary search tree', 'bst', 'avl', 'red black', 'expression tree'],
+    'bst': ['avl', 'red black', 'threaded', 'heap', 'skewed'],
+    'expr-tree': ['avl', 'red black'],
+    'forests': ['avl', 'red black'],
+    'graphs-rep': ['bfs', 'dfs', 'traversal', 'spanning'],
+    'graph-traversal': ['adjacency matrix', 'incidence matrix', 'binary tree', 'inorder', 'preorder', 'postorder'],
+    'hashing': ['sort', 'file'],
+    'sorting': ['hash', 'file'],
+    'files': ['hash', 'sorting'],
+    'ds-basics': ['stack', 'queue', 'tree', 'graph', 'hash']
+  };
+
   const TOPIC_BY_ID = {};
   TAXONOMY.topics.forEach(function (t) { TOPIC_BY_ID[t.id] = t; });
 
@@ -173,6 +195,13 @@
       if (words === 1 && GENERIC.has(term)) w = 0.7;
       const body = esc(term).replace(/\s+/g, '\\s+').replace(/([a-z])$/, '$1(?:s|es|ing|ed)?');
       t._kw.push({ term: k, w: w, re: new RegExp('\\b' + body + '\\b', 'i') });
+    });
+  });
+
+  TAXONOMY.topics.forEach(function (t) {
+    t._ex = (EXCLUDES[t.id] || []).map(function (k) {
+      const body = esc(k).replace(/\s+/g, '\\s+').replace(/([a-z])$/, '$1(?:s|es|ing|ed)?');
+      return { term: k, re: new RegExp('\\b' + body + '\\b', 'i') };
     });
   });
 
@@ -467,6 +496,14 @@
       t._kw.forEach(function (k) {
         if (k.re.test(text)) { score += k.w; matched.push(k.term); }
       });
+      const excluded = [];
+      t._ex.forEach(function (k) {
+        if (k.re.test(text)) excluded.push(k.term);
+      });
+      if (excluded.length) {
+        score = Math.max(0, score - Math.min(5, 2.5 * excluded.length));
+        if (score > 0) matched.push('−' + excluded.join(', −'));
+      }
       if (q.module && t.module === q.module) score *= MODULE_BONUS;
       return { topic: t, score: score, matched: matched };
     }).filter(function (s) { return s.score > 0; });
@@ -498,6 +535,7 @@
       const out = Object.assign({}, q);
       out.topicId = t.topicId;
       out.tag = t;
+      out.confidence = t.confidence;
       out.autoTopicId = t.topicId;
       return out;
     });
@@ -615,8 +653,14 @@
    * @param {Array} questions tagged questions
    * @param {Object} weights {freq, marks, recency} summing to 1
    */
-  function rankTopics(questions, weights) {
+  const REVIEW_THRESHOLD = 60;
+
+  function rankTopics(allQuestions, weights) {
     const w = Object.assign({}, DEFAULT_WEIGHTS, weights || {});
+    const conf = function (q) { return q.confidence == null ? 100 : q.confidence; };
+    const questions = allQuestions.filter(function (q) { return conf(q) >= REVIEW_THRESHOLD; });
+    const needsReview = allQuestions.filter(function (q) { return conf(q) < REVIEW_THRESHOLD; })
+      .sort(function (a, b) { return conf(a) - conf(b); });
     const sessions = {};
     questions.forEach(function (q) {
       if (!sessions[q.sessionKey]) sessions[q.sessionKey] = { key: q.sessionKey, label: q.sessionLabel };
@@ -656,6 +700,10 @@
       r.marksNorm = r.marks / maxMarks;
       r.recencyNorm = r.recency / maxRecency;
       r.score = w.freq * r.freqNorm + w.marks * r.marksNorm + w.recency * r.recencyNorm;
+      r.modules = {};
+      r.questions.forEach(function (q) { if (q.module) r.modules[q.module] = (r.modules[q.module] || 0) + 1; });
+      r.moduleList = Object.keys(r.modules).map(Number).sort(function (a, b) { return a - b; });
+      r.moduleLabel = r.moduleList.length ? r.moduleList.map(function (m) { return 'M' + m; }).join('/') : '';
       r.sessions = Object.keys(r.sessionKeys).map(Number).sort(function (a, b) { return a - b; })
         .map(function (k) { return sessions[k].label; });
       r.lastSessionKey = Math.max.apply(null, Object.keys(r.sessionKeys).map(Number));
@@ -672,6 +720,8 @@
 
     return {
       rows: rows,
+      needsReview: needsReview,
+      reviewThreshold: REVIEW_THRESHOLD,
       weights: w,
       sessions: order.map(function (k) { return sessions[k]; }),
       totals: {
@@ -679,6 +729,8 @@
         papers: order.length,
         marks: questions.reduce(function (s, q) { return s + (q.marks || 0); }, 0),
         untagged: questions.filter(function (q) { return !q.topicId; }).length,
+        review: needsReview.length,
+        considered: allQuestions.length,
         noMarks: questions.filter(function (q) { return q.marks == null; }).length
       }
     };
