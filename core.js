@@ -502,19 +502,22 @@
             o.term.toLowerCase().indexOf(h.term.toLowerCase()) >= 0;
         });
       });
-      let score = kept.reduce(function (a, h) { return a + h.w; }, 0);
+      const raw = kept.reduce(function (a, h) { return a + h.w; }, 0);
       const matched = kept.map(function (h) { return h.term; });
       const excluded = [];
       t._ex.forEach(function (k) {
         if (k.re.test(text)) excluded.push(k.term);
       });
-      if (excluded.length) {
-        // A topic that names its own exclusion does not get to claim the question.
-        score = 0;
-      }
-      if (q.module && t.module === q.module) score *= MODULE_BONUS;
-      return { topic: t, score: score, matched: matched };
-    }).filter(function (s) { return s.score > 0; });
+      // A topic that names its own exclusion does not get to claim the question.
+      const score = excluded.length ? 0 : raw;
+      const bonus = (q.module && t.module === q.module) ? MODULE_BONUS : 1;
+      return { topic: t, score: score * bonus, raw: raw * bonus, matched: matched, vetoed: excluded.length > 0 };
+    }).filter(function (s) { return s.score > 0 || s.raw > 0; });
+
+    // Every topic vetoed the question: keep a discounted best guess so a human still has a lead.
+    if (!scored.some(function (s) { return s.score > 0; })) {
+      scored.forEach(function (s) { s.score = s.raw * 0.6; });
+    }
 
     const best = scored.slice().sort(byScore);
     const top = best[0] || { topic: null, score: 0, matched: [] };
