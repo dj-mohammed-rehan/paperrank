@@ -242,3 +242,16 @@ input[type="range"] { accent-color: var(--navy); width: 100%; }
   .col-bar { width: 90px; }
   .rank-table th:nth-child(6), .rank-table td:nth-child(6) { display: none; }
 }
+
+/* ---------- review ---------- */
+
+.reviews { display: grid; gap: 8px; }
+.review-item {
+  display: grid; grid-template-columns: 1fr 210px; gap: 14px; align-items: start;
+  background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--amber);
+  border-radius: 10px; padding: 11px 14px;
+}
+.review-text { font-size: 13.5px; }
+.review-meta { display: flex; gap: 10px; flex-wrap: wrap; font-size: 12px; color: var(--ink-3); margin-top: 5px; }
+.review-meta b { color: var(--ink-2); }
+@media (max-width: 820px) { .review-item { grid-template-columns: 1fr; } }
