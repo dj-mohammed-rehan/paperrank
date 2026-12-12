@@ -491,18 +491,26 @@
     const MODULE_BONUS = 1.25;
 
     const scored = TAXONOMY.topics.map(function (t) {
-      let score = 0;
-      const matched = [];
+      const hits = [];
       t._kw.forEach(function (k) {
-        if (k.re.test(text)) { score += k.w; matched.push(k.term); }
+        if (k.re.test(text)) hits.push({ term: k.term, w: k.w });
       });
+      // "singly linked" inside "singly linked list" must not count twice.
+      const kept = hits.filter(function (h) {
+        return !hits.some(function (o) {
+          return o !== h && o.term.length > h.term.length &&
+            o.term.toLowerCase().indexOf(h.term.toLowerCase()) >= 0;
+        });
+      });
+      let score = kept.reduce(function (a, h) { return a + h.w; }, 0);
+      const matched = kept.map(function (h) { return h.term; });
       const excluded = [];
       t._ex.forEach(function (k) {
         if (k.re.test(text)) excluded.push(k.term);
       });
       if (excluded.length) {
-        score = Math.max(0, score - Math.min(5, 2.5 * excluded.length));
-        if (score > 0) matched.push('−' + excluded.join(', −'));
+        // A topic that names its own exclusion does not get to claim the question.
+        score = 0;
       }
       if (q.module && t.module === q.module) score *= MODULE_BONUS;
       return { topic: t, score: score, matched: matched };
